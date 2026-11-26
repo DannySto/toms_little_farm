@@ -1,0 +1,37 @@
+{
+  "identifier": "A85D1905-094B-4B0A-B8CB-6F396E8F81DD",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "4.99",
+      "familyShareable": false,
+      "internalID": "C0FFBB30-92EA-4EB7-953C-CBF2480602AB",
+      "localizations": [
+        {
+          "description": "Unlock ten more farm games.",
+          "displayName": "Unlock all games",
+          "locale": "en_US"
+        },
+        {
+          "description": "Ontgrendel de andere tien boerderijspellen.",
+          "displayName": "Ontgrendel alle spellen",
+          "locale": "nl_NL"
+        }
+      ],
+      "productID": "nl.tomslittlefarm.app.allgames",
+      "referenceName": "All Games",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
+}

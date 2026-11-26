@@ -1,0 +1,19 @@
+{
+  "barn": [
+    "feed",
+    "care",
+    "sounds"
+  ],
+  "field": [
+    "tractor"
+  ],
+  "garden": [
+    "garden"
+  ],
+  "orchard": [
+    "apples"
+  ],
+  "coop": [
+    "eggs"
+  ]
+}

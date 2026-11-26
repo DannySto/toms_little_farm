@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Eleven farm games for ages 3–5 on iPhone and iPad, with spoken instructions in English or Dutch.">
+  <title>Toms Little Farm · Farm games for ages 3–5</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #243821;
+      --muted: #465942;
+      --cream: #fffaf0;
+      --paper: #fffdf8;
+      --green: #315e35;
+      --line: #dfdfc8;
+      --display: Georgia, serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--cream); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid #a24018; outline-offset: 5px; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2, h3 { font-family: var(--display); line-height: 1.05; }
+    h2 { font-size: clamp(2.3rem, 5vw, 4rem); letter-spacing: -.045em; }
+
+    .wrap { width: min(100% - 3rem, 75rem); margin-inline: auto; }
+    .masthead { border-bottom: 1px solid var(--line); }
+    .masthead .wrap, .footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+    .brand { display: inline-flex; align-items: center; gap: .65rem; font-weight: 750; text-decoration: none; }
+    .brand img { width: 2.25rem; height: 2.25rem; border-radius: .55rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-weight: 650; }
+    nav a { text-decoration: none; }
+    nav a:hover, .footer a:hover { text-decoration: underline; text-underline-offset: .22em; }
+
+    .hero { display: grid; grid-template-columns: .78fr 1.22fr; align-items: center; gap: clamp(1.5rem, 4vw, 4rem); padding-block: clamp(2rem, 6vw, 5.5rem); }
+    .hero .platform { color: var(--green); font-weight: 750; margin-bottom: .85rem; }
+    h1 { font-size: clamp(3.35rem, 7vw, 6.4rem); letter-spacing: -.075em; }
+    .hero p:not(.platform) { color: var(--muted); font-size: clamp(1.075rem, 2vw, 1.24rem); max-width: 32ch; margin-block: 1.25rem 1.65rem; }
+    .button { display: inline-block; padding: .75rem 1.2rem; border-radius: 100vw; background: var(--green); color: white; text-decoration: none; font-weight: 750; }
+    .button:hover { background: #244929; }
+    .hero-image { overflow: hidden; border-radius: 1.35rem; border: .4rem solid var(--paper); background: #b5dded; box-shadow: 0 18px 40px #34442f24; }
+    .hero-image img { width: 100%; height: auto; }
+
+    .games { padding-block: clamp(2.5rem, 6vw, 5rem); border-block: 1px solid var(--line); background: #edf2dc; }
+    .games h2 { margin-bottom: 1.5rem; }
+    .game-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.15rem; }
+    .game { overflow: hidden; min-width: 0; border-radius: 1rem; border: 1px solid #d6dfc6; background: var(--paper); }
+    .game img { width: 100%; height: auto; aspect-ratio: 2622 / 1206; background: #222; }
+    .game div { padding: .9rem 1rem 1.05rem; }
+    .game h3 { font-size: 1.45rem; }
+    .game p { margin-top: .35rem; color: var(--muted); }
+    .game:first-child { grid-column: span 2; display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; background: #f8e6b8; }
+    .game:first-child img { height: 100%; object-fit: cover; }
+    .game:first-child h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
+
+    .preview { display: grid; grid-template-columns: .65fr 1.35fr; align-items: center; gap: clamp(1rem, 5vw, 4rem); padding-block: clamp(2.5rem, 6vw, 5rem); }
+    .preview img { width: 100%; height: auto; border-radius: 1rem; }
+    .preview p { margin-top: 1rem; color: var(--muted); }
+    .parents { padding-block: clamp(2.5rem, 5vw, 4rem); background: #254528; color: #fffdf4; }
+    .parents .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 1.5rem; }
+    .parents h3 { font-size: 1.4rem; }
+    .parent-details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem; }
+    .parent-details p { margin-top: .35rem; color: #f0f3e4; }
+    .footer a { text-decoration: none; }
+
+    @media (max-width: 51rem) {
+      .hero, .preview, .parents .wrap { grid-template-columns: 1fr; }
+      .game-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 34rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .masthead .wrap { align-items: flex-start; flex-direction: column; }
+      .game-grid, .game:first-child, .parent-details { grid-template-columns: 1fr; }
+      .game:first-child { grid-column: auto; }
+      .game:first-child img { height: auto; }
+      .footer .wrap { flex-wrap: wrap; }
+    }
+
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="#top">
+        <img src="assets/app-icon.png" alt="" width="36" height="36">
+        Toms Little Farm
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#games">Games</a>
+        <a href="#parents">For parents</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="title">
+      <div>
+        <p class="platform">Ages 3–5 · iPhone and iPad</p>
+        <h1 id="title">Toms Little Farm</h1>
+        <p>Catch apples, feed the animals and explore eleven farm games. Spoken instructions are available in English and Dutch.</p>
+        <a class="button" href="#games">Explore the games</a>
+      </div>
+      <div class="hero-image">
+        <img src="assets/01-main-farm-map.jpg" alt="The farm map with the barn, field, garden, chicken coop and apple tree" width="1440" height="662" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="games" id="games" aria-labelledby="games-title">
+      <div class="wrap">
+        <h2 id="games-title">Eleven farm games</h2>
+        <div class="game-grid">
+          <article class="game">
+            <img src="assets/04-catch-apples.jpg" alt="A basket beneath an apple tree with apples falling" width="960" height="442" loading="lazy">
+            <div><h3>Catch apples</h3><p>Move the basket under falling apples and water the tree to grow more.</p></div>
+          </article>
+          <article class="game">
+            <img src="assets/03-drive-the-tractor.jpg" alt="A red tractor hauling a hay bale" width="960" height="442" loading="lazy">
+            <div><h3>Drive the tractor</h3><p>Pick up hay bales and deliver them to the barn.</p></div>
+          </article>
+          <article class="game">
+            <img src="assets/13-feed-the-animals.jpg" alt="A farm animal waiting to be fed" width="960" height="442" loading="lazy">
+            <div><h3>Feed the animals</h3><p>Pick the food each animal likes best.</p></div>
+          </article>
+          <article class="game">
+            <img src="assets/14-wash-and-brush.jpg" alt="An animal in the barn with grooming tools" width="960" height="442" loading="lazy">
+            <div><h3>Wash and brush</h3><p>Use a sponge, brush or shower to help the animals get clean.</p></div>
+          </article>
+          <article class="game">
+            <img src="assets/15-animal-sounds.jpg" alt="Farm animals lined up for the sound quiz" width="960" height="442" loading="lazy">
+            <div><h3>Animal sounds</h3><p>Listen to a real animal sound and tap the animal that made it.</p></div>
+          </article>
+          <article class="game">
+            <img src="assets/05-vegetable-garden.jpg" alt="Garden beds with vegetables and a watering can" width="960" height="442" loading="lazy">
+            <div><h3>The vegetable garden</h3><p>Plant seeds, water them and harvest the vegetables.</p></div>
+          </article>
+          <article class="game">
+            <img src="assets/11-find-the-eggs.jpg" alt="White and brown eggs in nests beside a basket" width="960" height="442" loading="lazy">
+            <div><h3>Find the eggs</h3><p>Collect eggs by colour and hear them counted out loud.</p></div>
+          </article>
+          <article class="game">
+            <img src="assets/06-match-baby-animals.jpg" alt="Baby animals and their parents in a meadow" width="960" height="442" loading="lazy">
+            <div><h3>Match the baby animals</h3><p>Help each baby find its parent.</p></div>
+          </article>
+          <article class="game">
+            <img src="assets/07-hide-and-seek.jpg" alt="Bushes and hiding places in the rabbit’s meadow" width="960" height="442" loading="lazy">
+            <div><h3>Hide and seek</h3><p>Look for the rabbit hiding among the bushes.</p></div>
+          </article>
+          <article class="game">
+            <img src="assets/08-fix-the-fence.jpg" alt="A wooden fence with gaps for missing boards" width="960" height="442" loading="lazy">
+            <div><h3>Fix the fence</h3><p>Fit the missing boards and hammer in the nails.</p></div>
+          </article>
+          <article class="game">
+            <img src="assets/09-help-the-ducklings.jpg" alt="Ducklings beside stepping stones in a creek" width="960" height="442" loading="lazy">
+            <div><h3>Help the ducklings cross</h3><p>Lay stepping stones to help the ducklings reach the other bank.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="preview wrap" aria-labelledby="east-title">
+      <div>
+        <h2 id="east-title">Across the farm</h2>
+        <p>Swipe to the east map to find the baby animals, the rabbit’s hiding places, the fence and the duck pond.</p>
+      </div>
+      <img src="assets/02-east-farm-map.jpg" alt="The east map with four game locations marked by padlocks" width="1440" height="662" loading="lazy">
+    </section>
+
+    <section class="parents" id="parents" aria-labelledby="parents-title">
+      <div class="wrap">
+        <h2 id="parents-title">For parents</h2>
+        <div class="parent-details">
+          <div><h3>Free to start</h3><p>Download the app for free and play Catch Apples right away. A one-time in-app purchase unlocks the other ten games.</p></div>
+          <div><h3>Spoken instructions</h3><p>Choose English or Dutch in the parent settings. You can adjust spoken instructions, music, sound effects and background animal sounds separately.</p></div>
+          <div><h3>Play at your own pace</h3><p>The games work offline and have no ads, accounts or subscriptions.</p></div>
+          <div><h3>Progress on this device</h3><p>The app saves preferences and progress for some games on the device.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Toms Little Farm</span>
+      <nav aria-label="Footer navigation">
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+        <a href="#top">Back to top</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

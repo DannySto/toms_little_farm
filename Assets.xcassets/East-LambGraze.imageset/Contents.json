@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "LambGraze.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

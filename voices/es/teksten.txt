@@ -1,0 +1,43 @@
+hola-quieres-jugar.mp3 — ¡Hola! ¿Quieres jugar?
+bienvenido-al-granero.mp3 — ¡Te doy la bienvenida al granero! Elige un juego.
+bien-hecho.mp3 — ¡Bien hecho!
+lo-has-hecho-genial.mp3 — ¡Lo has hecho genial!
+dar-de-comer.mp3 — ¿Me puedes dar de comer?
+lavar.mp3 — ¿Me puedes lavar?
+cepillar.mp3 — ¿Me puedes cepillar?
+enjuagar.mp3 — ¿Me puedes enjuagar?
+que-animal-oyes.mp3 — ¿Qué animal oyes?
+que-como.mp3 — ¿Qué como?
+cada-cria.mp3 — Lleva a cada cría con su mamá o su papá.
+busca-a-ver-si-encuentras.mp3 — A ver si encuentras al conejito.
+busca-el-conejito.mp3 — Busca al conejito.
+ayuda-a-los-patitos.mp3 — ¿Puedes ayudar a los patitos a cruzar?
+busca-el-huevo-blanco.mp3 — Busca el huevo blanco.
+busca-el-huevo-marron.mp3 — Busca el huevo marrón.
+busca-los-dos-huevos-blancos.mp3 — Busca los dos huevos blancos.
+busca-los-dos-huevos-marrones.mp3 — Busca los dos huevos marrones.
+busca-los-tres-huevos-blancos.mp3 — Busca los tres huevos blancos.
+busca-los-tres-huevos-marrones.mp3 — Busca los tres huevos marrones.
+busca-los-cuatro-huevos-blancos.mp3 — Busca los cuatro huevos blancos.
+busca-los-cuatro-huevos-marrones.mp3 — Busca los cuatro huevos marrones.
+uno.mp3 — uno.
+dos.mp3 — dos.
+tres.mp3 — tres.
+cuatro.mp3 — cuatro.
+cinco.mp3 — cinco.
+seis.mp3 — seis.
+siete.mp3 — siete.
+ocho.mp3 — ocho.
+nueve.mp3 — nueve.
+diez.mp3 — diez.
+atrapa-las-manzanas.mp3 — Atrapa las manzanas con la cesta.
+riega-el-arbol.mp3 — Riega el árbol.
+lleva-la-bala-de-heno.mp3 — Lleva la bala de heno al granero.
+planta-las-semillas.mp3 — Planta las semillas en la tierra.
+riega-las-semillas.mp3 — Riega las semillas.
+pon-las-verduras-en-la-cesta.mp3 — Pon las verduras en la cesta.
+coloca-las-tablas.mp3 — Coloca las tablas en los huecos.
+clava-el-clavo.mp3 — Clava el clavo con el martillo.
+haz-un-camino-de-piedras.mp3 — Haz un camino de piedras por el agua.
+arreglas-la-valla.mp3 — ¿Arreglas la valla?
+puedes-arreglar-la-valla.mp3 — ¿Puedes arreglar la valla?

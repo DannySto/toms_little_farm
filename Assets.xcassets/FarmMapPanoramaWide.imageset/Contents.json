@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "FarmMapPanoramaWide.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

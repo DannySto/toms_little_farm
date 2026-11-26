@@ -1,0 +1,45 @@
+{
+  "image": "FarmAnimals",
+  "columns": 4,
+  "rows": 2,
+  "animals": {
+    "cow": {
+      "column": 0,
+      "row": 0
+    },
+    "pig": {
+      "column": 1,
+      "row": 0
+    },
+    "sheep": {
+      "column": 2,
+      "row": 0
+    },
+    "chicken": {
+      "column": 3,
+      "row": 0
+    },
+    "horse": {
+      "column": 0,
+      "row": 1
+    },
+    "rabbit": {
+      "column": 1,
+      "row": 1
+    },
+    "goat": {
+      "column": 2,
+      "row": 1
+    },
+    "duck": {
+      "column": 3,
+      "row": 1
+    }
+  },
+  "individualImages": {
+    "goose": "Animal-goose",
+    "donkey": "Animal-donkey",
+    "dog": "Animal-dog",
+    "cat": "Animal-cat"
+  }
+}

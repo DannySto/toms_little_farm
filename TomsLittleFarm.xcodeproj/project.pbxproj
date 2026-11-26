@@ -1,0 +1,858 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02109FF136B724BBEBAFC4DB /* GameAccessTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E37B973B3D4E48332A32BBF7 /* GameAccessTests.swift */; };
+		02A0480EECC1C407A7167369 /* activities.json in Resources */ = {isa = PBXBuildFile; fileRef = 4529A2E15BD900294D9D934E /* activities.json */; };
+		04631B7A533F3A856D99305D /* goose.wav in Resources */ = {isa = PBXBuildFile; fileRef = 630393958C5072FA192A135A /* goose.wav */; };
+		0574DF25F50F3318CCC7DED2 /* EastFarmView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58B4EB10F57F6036F1C45058 /* EastFarmView.swift */; };
+		07F663C21D0AF5C709483EC5 /* tractor-idle.wav in Resources */ = {isa = PBXBuildFile; fileRef = 9101479DBB96E0EBF08B5FE7 /* tractor-idle.wav */; };
+		097F62258D6E973F8286C821 /* rabbit.wav in Resources */ = {isa = PBXBuildFile; fileRef = 25F6AD667641A076D0305AE6 /* rabbit.wav */; };
+		0D85DBF0CFA9C3D7FA069326 /* EastGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 317B386B664A7E049392B9AE /* EastGameView.swift */; };
+		0EE34EEA859A162150306654 /* duck.wav in Resources */ = {isa = PBXBuildFile; fileRef = C300655E4636FCC6E71DE4FC /* duck.wav */; };
+		114FCF9F91B0FDBD2598D3A7 /* cow.wav in Resources */ = {isa = PBXBuildFile; fileRef = 9B4BD0F3F1A45AEDA216BF63 /* cow.wav */; };
+		209DED27A9A9E8159C9B5A6B /* munch.wav in Resources */ = {isa = PBXBuildFile; fileRef = 752940E7140EDEB255F98344 /* munch.wav */; };
+		26D44636ACB354C5DCACED42 /* horse.wav in Resources */ = {isa = PBXBuildFile; fileRef = 3DD1D1FFF4581868FC8CD134 /* horse.wav */; };
+		2A3A916FE4F0B920A4A95FBF /* watering.wav in Resources */ = {isa = PBXBuildFile; fileRef = F9038C9A19838D6639163443 /* watering.wav */; };
+		2CAA1984230A7989A3188B72 /* AudioContentTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E10585BE833867CE499E6A3 /* AudioContentTests.swift */; };
+		2F4173B67D3428F09822C63E /* orchard-watering.wav in Resources */ = {isa = PBXBuildFile; fileRef = 1D2C9F3B89CE1F5717F8C0FD /* orchard-watering.wav */; };
+		2F6DCCA57EB563587A7E55CF /* AppleGameArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76118EDB882B4C5C9C536A47 /* AppleGameArtwork.swift */; };
+		3543AD54D26BC03BEF59A1D0 /* swipe.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2794E23C2085C6518E4181F2 /* swipe.wav */; };
+		38D2F706E4BB2380503C0519 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 70D1FA95555D550B0FACCC76 /* InfoPlist.strings */; };
+		3BBFFEC7BED46102BD57FD2E /* hammer-tap.wav in Resources */ = {isa = PBXBuildFile; fileRef = 1538F1754430DBFA6158E2AD /* hammer-tap.wav */; };
+		458E8360294677AF9264BB21 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8A4A314F6005395E3414994E /* Assets.xcassets */; };
+		4882B0D2480B80F4B1400F80 /* care-shower.wav in Resources */ = {isa = PBXBuildFile; fileRef = F8E388F9B75C50C8B7FFD399 /* care-shower.wav */; };
+		4B001152CEB63AB41C866249 /* care-brush.wav in Resources */ = {isa = PBXBuildFile; fileRef = 7EE508E4F2BDCE37A96AB71A /* care-brush.wav */; };
+		4F7F6BDCF5C06F8DC0D5D340 /* EastFarm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F08BD0DE32C7B52FEA82008 /* EastFarm.swift */; };
+		5F25F8975331456701D42302 /* AppleVisitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CDAD3DE830D927F3B2425C1 /* AppleVisitTests.swift */; };
+		60332FFAC52AC0F2B1576EF0 /* BoundaryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81F50104EA1BD7666C18A45B /* BoundaryTests.swift */; };
+		63B3850E01F73692836AC7FC /* FarmWorldScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3144D7B27D27E89131C9843D /* FarmWorldScene.swift */; };
+		6509E2E7768C518D3E8A06FC /* AllGames.storekit in Resources */ = {isa = PBXBuildFile; fileRef = F861A23DEB55CE16D04831D9 /* AllGames.storekit */; };
+		66D079A43C63F98FD01AD74A /* AudioCue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ACC5737101A1B1C7CE82C0F /* AudioCue.swift */; };
+		70949683898A1A889153B7D7 /* tractor-engine.wav in Resources */ = {isa = PBXBuildFile; fileRef = 82D2B1538FA7DA34D10096B0 /* tractor-engine.wav */; };
+		78866D7943C00DDACF7C8BB7 /* AnimalArtworkStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DBE19FBAB4671248C841D62 /* AnimalArtworkStore.swift */; };
+		7931EDBF76B0E3483916F2C8 /* voices in Resources */ = {isa = PBXBuildFile; fileRef = 6D35B77A7E45EC4689C11EE9 /* voices */; };
+		7BFD3CE5F3D42860F9F89774 /* GameLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22231E45977025C43BEF659A /* GameLogicTests.swift */; };
+		7D37CEF3BBAA8B3BB3E732CF /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 88551F1CAD796A5172D6DA7C /* PrivacyInfo.xcprivacy */; };
+		7FBD974CD748B0B1A19392DF /* care-sponge.wav in Resources */ = {isa = PBXBuildFile; fileRef = 00FDA5239EF21DDAD274683A /* care-sponge.wav */; };
+		85796D7C39E81B495EAA25CE /* goat.wav in Resources */ = {isa = PBXBuildFile; fileRef = 3585904CFC37AF40581FACA2 /* goat.wav */; };
+		85BA5B5B4943333ADDD87C3F /* audio-sources.json in Resources */ = {isa = PBXBuildFile; fileRef = 13BD08DBD843EA7A15407600 /* audio-sources.json */; };
+		89BF8051BE0F9E6218776299 /* GameAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 753A4F7C21C47E626825FB14 /* GameAccess.swift */; };
+		8B0A85812C245654B1FE5D17 /* stream-water.wav in Resources */ = {isa = PBXBuildFile; fileRef = 88F5E5E7C9EC214ED5239E79 /* stream-water.wav */; };
+		8B67AF829F40EA0FDF9B0469 /* apple-pop.wav in Resources */ = {isa = PBXBuildFile; fileRef = 427EFA5A9D7AB680EF70C750 /* apple-pop.wav */; };
+		8D8B026F2836064A9CEEB36D /* donkey.wav in Resources */ = {isa = PBXBuildFile; fileRef = B58FD7AE0242416A1A6CFFA6 /* donkey.wav */; };
+		8DFE2778E5AE55CF829EF398 /* mouse-squeak.wav in Resources */ = {isa = PBXBuildFile; fileRef = D160F170024CEE763B553343 /* mouse-squeak.wav */; };
+		94823624A8753D55BF580D87 /* success.wav in Resources */ = {isa = PBXBuildFile; fileRef = 9DD55F631E043B967300CACD /* success.wav */; };
+		9558A01E3C4B535FCBDFCFF0 /* cat.wav in Resources */ = {isa = PBXBuildFile; fileRef = 486DF868A899AF2316571EC2 /* cat.wav */; };
+		99A1FACC77512C32179641D5 /* EastFarmTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E6F8F5DEAED88CB3B77B94 /* EastFarmTests.swift */; };
+		9BE706399069AC4E99DE0C14 /* chick-peeps.wav in Resources */ = {isa = PBXBuildFile; fileRef = 1151B975F2144FA6E55EACCB /* chick-peeps.wav */; };
+		A0ADB52BC4B98E827406041C /* ambience.wav in Resources */ = {isa = PBXBuildFile; fileRef = 467B6602E384002D6497ABE1 /* ambience.wav */; };
+		A2061DE57804C0D0EB23CC36 /* GameLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42D4F2ADC9AF3986FD8D59C9 /* GameLogic.swift */; };
+		A8F33D3A58521BEAB3C3319D /* chicken.wav in Resources */ = {isa = PBXBuildFile; fileRef = 252E1F4710F91BB7BD90BEEC /* chicken.wav */; };
+		AE247DD439FC2E90463E1A89 /* growth.wav in Resources */ = {isa = PBXBuildFile; fileRef = 373B9D553AA134F56C812631 /* growth.wav */; };
+		AE8C61FF755B00CB94004557 /* error.wav in Resources */ = {isa = PBXBuildFile; fileRef = 15A71EF52A7FC2965A13B451 /* error.wav */; };
+		B39FBBB5B7C4A9B6C51D2743 /* pig.wav in Resources */ = {isa = PBXBuildFile; fileRef = DF774676033D8036BBD67F0A /* pig.wav */; };
+		B500CC6FFB4DD3C47342FA09 /* barn-music.wav in Resources */ = {isa = PBXBuildFile; fileRef = F4671E5586BEE59F951ECBC0 /* barn-music.wav */; };
+		B598537E53FE6A52307C10CA /* dog.wav in Resources */ = {isa = PBXBuildFile; fileRef = 43BE08759D89EFDDC399030C /* dog.wav */; };
+		B8115D3AB5740797FF782B20 /* AnimalIllustrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1F7166703663CC28C4BB1A6 /* AnimalIllustrationView.swift */; };
+		BED746F7811657F2BA04A86D /* rabbit-eat.wav in Resources */ = {isa = PBXBuildFile; fileRef = F810C4FD7657190D0341628B /* rabbit-eat.wav */; };
+		C3589BB3550DC0F16E2E51EC /* AnimalArtworkCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7740D4AA338C86CBC761BE18 /* AnimalArtworkCatalog.swift */; };
+		C7918462F29ACF37DD924CA4 /* AppleVisit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 895AD657044A4662FCFA052B /* AppleVisit.swift */; };
+		C79FC6E42276373E695A5573 /* AnimalRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 206742768135444CD8773864 /* AnimalRenderer.swift */; };
+		CCC5A96043F8CF078B57DA08 /* coop-ambience.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2D9FEA1B9D1D2EB51AB52AF6 /* coop-ambience.wav */; };
+		D09E80C772FB5A2D3FA08C34 /* animals.json in Resources */ = {isa = PBXBuildFile; fileRef = 289047E5949B1C69B34E1C40 /* animals.json */; };
+		D67AC46FD2B5A44773B221F0 /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A57EA98822E32E280E0F020F /* AudioManager.swift */; };
+		D7C184523622BA2323980E21 /* bird.wav in Resources */ = {isa = PBXBuildFile; fileRef = 145FABB9912719B10F7475A0 /* bird.wav */; };
+		D8A922DC6794EE630BFB4BD1 /* EggGameArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = E09AE7E82CBF62EC4B61A078 /* EggGameArtwork.swift */; };
+		DF2BDFD7A2FB9973D25A9B40 /* fish-splash.wav in Resources */ = {isa = PBXBuildFile; fileRef = 0B31637C1F0513FEB98F1616 /* fish-splash.wav */; };
+		E9751ABCFDDC0510CF4AA838 /* MainMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EC4C5C2720F091206F1E5B3 /* MainMenuView.swift */; };
+		E9BD457DE2EEF133F2B7C8A9 /* tractor-horn.wav in Resources */ = {isa = PBXBuildFile; fileRef = 7C5DBEB98C0A1C2EBD478250 /* tractor-horn.wav */; };
+		ED82A4FD142937C92C451E32 /* farm-animals.wav in Resources */ = {isa = PBXBuildFile; fileRef = FF65A0E1ED949541D20B4D91 /* farm-animals.wav */; };
+		EF1818DC3B89A3DC47354B36 /* fly-buzz.wav in Resources */ = {isa = PBXBuildFile; fileRef = 9BD22B3906707A6A62A4CDCB /* fly-buzz.wav */; };
+		F0A9E25E10645AC5999EDAE3 /* fence-hammer.wav in Resources */ = {isa = PBXBuildFile; fileRef = 708F3434EE192A9D42E4BAE3 /* fence-hammer.wav */; };
+		F5A1AE8C7B32BBD48CFD3EAC /* sheep.wav in Resources */ = {isa = PBXBuildFile; fileRef = DBE6D2C5E6C65F9CC2EF96D0 /* sheep.wav */; };
+		FC1EE58C4DF0FD041B869B8F /* MijnKleineBoerderijApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E268EE644E9F292984910A24 /* MijnKleineBoerderijApp.swift */; };
+		FCFE66A8F13218FC73C13D6B /* coop-animals.wav in Resources */ = {isa = PBXBuildFile; fileRef = 03017BC9956F18DB87A701B9 /* coop-animals.wav */; };
+		FDC37B700C52A3836172DEDC /* care-shower-loop.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6A710DEEAA4283A21411DC1C /* care-shower-loop.wav */; };
+		FFFAEEA4CCD62BA0CA482CEA /* animal-artwork.json in Resources */ = {isa = PBXBuildFile; fileRef = F432F84344E60B46C7D31695 /* animal-artwork.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		934C72FFBF6E184A8178DB80 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0E9676E757F7AFC035064F59 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EBF93AA7EA7DFB9BDE39CAC3;
+			remoteInfo = TomsLittleFarm;
+		};
+		E4BEB708FE5BC68CD1E7E4B9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0E9676E757F7AFC035064F59 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EBF93AA7EA7DFB9BDE39CAC3;
+			remoteInfo = TomsLittleFarm;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00FDA5239EF21DDAD274683A /* care-sponge.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "care-sponge.wav"; sourceTree = "<group>"; };
+		03017BC9956F18DB87A701B9 /* coop-animals.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "coop-animals.wav"; sourceTree = "<group>"; };
+		0ACC5737101A1B1C7CE82C0F /* AudioCue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioCue.swift; sourceTree = "<group>"; };
+		0B31637C1F0513FEB98F1616 /* fish-splash.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "fish-splash.wav"; sourceTree = "<group>"; };
+		0E10585BE833867CE499E6A3 /* AudioContentTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioContentTests.swift; sourceTree = "<group>"; };
+		1151B975F2144FA6E55EACCB /* chick-peeps.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "chick-peeps.wav"; sourceTree = "<group>"; };
+		13BD08DBD843EA7A15407600 /* audio-sources.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "audio-sources.json"; sourceTree = "<group>"; };
+		145FABB9912719B10F7475A0 /* bird.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = bird.wav; sourceTree = "<group>"; };
+		1538F1754430DBFA6158E2AD /* hammer-tap.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "hammer-tap.wav"; sourceTree = "<group>"; };
+		15A71EF52A7FC2965A13B451 /* error.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = error.wav; sourceTree = "<group>"; };
+		1B5ED397C58E10953724AAC0 /* FarmStoreKitTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FarmStoreKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1D2C9F3B89CE1F5717F8C0FD /* orchard-watering.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "orchard-watering.wav"; sourceTree = "<group>"; };
+		206742768135444CD8773864 /* AnimalRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalRenderer.swift; sourceTree = "<group>"; };
+		22231E45977025C43BEF659A /* GameLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameLogicTests.swift; sourceTree = "<group>"; };
+		252E1F4710F91BB7BD90BEEC /* chicken.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = chicken.wav; sourceTree = "<group>"; };
+		25F6AD667641A076D0305AE6 /* rabbit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = rabbit.wav; sourceTree = "<group>"; };
+		2794E23C2085C6518E4181F2 /* swipe.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = swipe.wav; sourceTree = "<group>"; };
+		289047E5949B1C69B34E1C40 /* animals.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = animals.json; sourceTree = "<group>"; };
+		2D9FEA1B9D1D2EB51AB52AF6 /* coop-ambience.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "coop-ambience.wav"; sourceTree = "<group>"; };
+		2FB63F30AE685305747AF299 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3144D7B27D27E89131C9843D /* FarmWorldScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FarmWorldScene.swift; sourceTree = "<group>"; };
+		317B386B664A7E049392B9AE /* EastGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EastGameView.swift; sourceTree = "<group>"; };
+		3585904CFC37AF40581FACA2 /* goat.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = goat.wav; sourceTree = "<group>"; };
+		373B9D553AA134F56C812631 /* growth.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = growth.wav; sourceTree = "<group>"; };
+		3DD1D1FFF4581868FC8CD134 /* horse.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = horse.wav; sourceTree = "<group>"; };
+		427EFA5A9D7AB680EF70C750 /* apple-pop.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "apple-pop.wav"; sourceTree = "<group>"; };
+		42D4F2ADC9AF3986FD8D59C9 /* GameLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameLogic.swift; sourceTree = "<group>"; };
+		43BE08759D89EFDDC399030C /* dog.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = dog.wav; sourceTree = "<group>"; };
+		4529A2E15BD900294D9D934E /* activities.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = activities.json; sourceTree = "<group>"; };
+		467B6602E384002D6497ABE1 /* ambience.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = ambience.wav; sourceTree = "<group>"; };
+		486DF868A899AF2316571EC2 /* cat.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = cat.wav; sourceTree = "<group>"; };
+		58B4EB10F57F6036F1C45058 /* EastFarmView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EastFarmView.swift; sourceTree = "<group>"; };
+		630393958C5072FA192A135A /* goose.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = goose.wav; sourceTree = "<group>"; };
+		6A710DEEAA4283A21411DC1C /* care-shower-loop.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "care-shower-loop.wav"; sourceTree = "<group>"; };
+		6D35B77A7E45EC4689C11EE9 /* voices */ = {isa = PBXFileReference; lastKnownFileType = folder; path = voices; sourceTree = SOURCE_ROOT; };
+		6DBE19FBAB4671248C841D62 /* AnimalArtworkStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalArtworkStore.swift; sourceTree = "<group>"; };
+		6F08BD0DE32C7B52FEA82008 /* EastFarm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EastFarm.swift; sourceTree = "<group>"; };
+		708F3434EE192A9D42E4BAE3 /* fence-hammer.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "fence-hammer.wav"; sourceTree = "<group>"; };
+		70CDD19199B9D8BEBADC349D /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		752940E7140EDEB255F98344 /* munch.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = munch.wav; sourceTree = "<group>"; };
+		753A4F7C21C47E626825FB14 /* GameAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameAccess.swift; sourceTree = "<group>"; };
+		76118EDB882B4C5C9C536A47 /* AppleGameArtwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleGameArtwork.swift; sourceTree = "<group>"; };
+		7740D4AA338C86CBC761BE18 /* AnimalArtworkCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalArtworkCatalog.swift; sourceTree = "<group>"; };
+		7C5DBEB98C0A1C2EBD478250 /* tractor-horn.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "tractor-horn.wav"; sourceTree = "<group>"; };
+		7CDAD3DE830D927F3B2425C1 /* AppleVisitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleVisitTests.swift; sourceTree = "<group>"; };
+		7EE508E4F2BDCE37A96AB71A /* care-brush.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "care-brush.wav"; sourceTree = "<group>"; };
+		81F50104EA1BD7666C18A45B /* BoundaryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoundaryTests.swift; sourceTree = "<group>"; };
+		82D2B1538FA7DA34D10096B0 /* tractor-engine.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "tractor-engine.wav"; sourceTree = "<group>"; };
+		88551F1CAD796A5172D6DA7C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		88F5E5E7C9EC214ED5239E79 /* stream-water.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "stream-water.wav"; sourceTree = "<group>"; };
+		895AD657044A4662FCFA052B /* AppleVisit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleVisit.swift; sourceTree = "<group>"; };
+		8A4A314F6005395E3414994E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9101479DBB96E0EBF08B5FE7 /* tractor-idle.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "tractor-idle.wav"; sourceTree = "<group>"; };
+		9B4BD0F3F1A45AEDA216BF63 /* cow.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = cow.wav; sourceTree = "<group>"; };
+		9BD22B3906707A6A62A4CDCB /* fly-buzz.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "fly-buzz.wav"; sourceTree = "<group>"; };
+		9DD55F631E043B967300CACD /* success.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = success.wav; sourceTree = "<group>"; };
+		9EC4C5C2720F091206F1E5B3 /* MainMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMenuView.swift; sourceTree = "<group>"; };
+		A57EA98822E32E280E0F020F /* AudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioManager.swift; sourceTree = "<group>"; };
+		B1F7166703663CC28C4BB1A6 /* AnimalIllustrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalIllustrationView.swift; sourceTree = "<group>"; };
+		B58FD7AE0242416A1A6CFFA6 /* donkey.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = donkey.wav; sourceTree = "<group>"; };
+		BBCFA8528F8D0295B7C5D8A0 /* TomsLittleFarm.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TomsLittleFarm.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C300655E4636FCC6E71DE4FC /* duck.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = duck.wav; sourceTree = "<group>"; };
+		D160F170024CEE763B553343 /* mouse-squeak.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "mouse-squeak.wav"; sourceTree = "<group>"; };
+		DBE6D2C5E6C65F9CC2EF96D0 /* sheep.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = sheep.wav; sourceTree = "<group>"; };
+		DD0A70BB1FEFEC1E0949C5D6 /* FarmTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FarmTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DF774676033D8036BBD67F0A /* pig.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = pig.wav; sourceTree = "<group>"; };
+		E09AE7E82CBF62EC4B61A078 /* EggGameArtwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EggGameArtwork.swift; sourceTree = "<group>"; };
+		E268EE644E9F292984910A24 /* MijnKleineBoerderijApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MijnKleineBoerderijApp.swift; sourceTree = "<group>"; };
+		E37B973B3D4E48332A32BBF7 /* GameAccessTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameAccessTests.swift; sourceTree = "<group>"; };
+		F432F84344E60B46C7D31695 /* animal-artwork.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "animal-artwork.json"; sourceTree = "<group>"; };
+		F4671E5586BEE59F951ECBC0 /* barn-music.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "barn-music.wav"; sourceTree = "<group>"; };
+		F6E6F8F5DEAED88CB3B77B94 /* EastFarmTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EastFarmTests.swift; sourceTree = "<group>"; };
+		F6F8794D26109D12124E3148 /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nl; path = nl.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		F810C4FD7657190D0341628B /* rabbit-eat.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "rabbit-eat.wav"; sourceTree = "<group>"; };
+		F861A23DEB55CE16D04831D9 /* AllGames.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = AllGames.storekit; sourceTree = "<group>"; };
+		F8E388F9B75C50C8B7FFD399 /* care-shower.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "care-shower.wav"; sourceTree = "<group>"; };
+		F9038C9A19838D6639163443 /* watering.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = watering.wav; sourceTree = "<group>"; };
+		FF65A0E1ED949541D20B4D91 /* farm-animals.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "farm-animals.wav"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4804852C3BDAD6BE8CB0AEC7 /* Content */ = {
+			isa = PBXGroup;
+			children = (
+				4529A2E15BD900294D9D934E /* activities.json */,
+				F432F84344E60B46C7D31695 /* animal-artwork.json */,
+				289047E5949B1C69B34E1C40 /* animals.json */,
+				13BD08DBD843EA7A15407600 /* audio-sources.json */,
+				88551F1CAD796A5172D6DA7C /* PrivacyInfo.xcprivacy */,
+				7421411314CD8C7B802153A9 /* Audio */,
+			);
+			path = Content;
+			sourceTree = "<group>";
+		};
+		7421411314CD8C7B802153A9 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				467B6602E384002D6497ABE1 /* ambience.wav */,
+				427EFA5A9D7AB680EF70C750 /* apple-pop.wav */,
+				F4671E5586BEE59F951ECBC0 /* barn-music.wav */,
+				145FABB9912719B10F7475A0 /* bird.wav */,
+				7EE508E4F2BDCE37A96AB71A /* care-brush.wav */,
+				6A710DEEAA4283A21411DC1C /* care-shower-loop.wav */,
+				F8E388F9B75C50C8B7FFD399 /* care-shower.wav */,
+				00FDA5239EF21DDAD274683A /* care-sponge.wav */,
+				486DF868A899AF2316571EC2 /* cat.wav */,
+				1151B975F2144FA6E55EACCB /* chick-peeps.wav */,
+				252E1F4710F91BB7BD90BEEC /* chicken.wav */,
+				2D9FEA1B9D1D2EB51AB52AF6 /* coop-ambience.wav */,
+				03017BC9956F18DB87A701B9 /* coop-animals.wav */,
+				9B4BD0F3F1A45AEDA216BF63 /* cow.wav */,
+				43BE08759D89EFDDC399030C /* dog.wav */,
+				B58FD7AE0242416A1A6CFFA6 /* donkey.wav */,
+				C300655E4636FCC6E71DE4FC /* duck.wav */,
+				15A71EF52A7FC2965A13B451 /* error.wav */,
+				FF65A0E1ED949541D20B4D91 /* farm-animals.wav */,
+				708F3434EE192A9D42E4BAE3 /* fence-hammer.wav */,
+				0B31637C1F0513FEB98F1616 /* fish-splash.wav */,
+				9BD22B3906707A6A62A4CDCB /* fly-buzz.wav */,
+				3585904CFC37AF40581FACA2 /* goat.wav */,
+				630393958C5072FA192A135A /* goose.wav */,
+				373B9D553AA134F56C812631 /* growth.wav */,
+				1538F1754430DBFA6158E2AD /* hammer-tap.wav */,
+				3DD1D1FFF4581868FC8CD134 /* horse.wav */,
+				D160F170024CEE763B553343 /* mouse-squeak.wav */,
+				752940E7140EDEB255F98344 /* munch.wav */,
+				1D2C9F3B89CE1F5717F8C0FD /* orchard-watering.wav */,
+				DF774676033D8036BBD67F0A /* pig.wav */,
+				F810C4FD7657190D0341628B /* rabbit-eat.wav */,
+				25F6AD667641A076D0305AE6 /* rabbit.wav */,
+				DBE6D2C5E6C65F9CC2EF96D0 /* sheep.wav */,
+				88F5E5E7C9EC214ED5239E79 /* stream-water.wav */,
+				9DD55F631E043B967300CACD /* success.wav */,
+				2794E23C2085C6518E4181F2 /* swipe.wav */,
+				82D2B1538FA7DA34D10096B0 /* tractor-engine.wav */,
+				7C5DBEB98C0A1C2EBD478250 /* tractor-horn.wav */,
+				9101479DBB96E0EBF08B5FE7 /* tractor-idle.wav */,
+				F9038C9A19838D6639163443 /* watering.wav */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		83F706C5F27E4988187BAA40 = {
+			isa = PBXGroup;
+			children = (
+				8A4A314F6005395E3414994E /* Assets.xcassets */,
+				6D35B77A7E45EC4689C11EE9 /* voices */,
+				D298CEEDA3585D553C2489C6 /* App */,
+				4804852C3BDAD6BE8CB0AEC7 /* Content */,
+				EEE7C7C36FD6FA5BC237E02E /* Core */,
+				BAEB3498A4BAE30FBB86F45B /* StoreKitTests */,
+				928C18F34F5A12C6679EE58B /* Tests */,
+				CCE54E59A5E6E53232602D67 /* UI */,
+				FF327CA2BE9195396DF54652 /* World */,
+				F5A0F9BB2C82342A9696A15B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		928C18F34F5A12C6679EE58B /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				7CDAD3DE830D927F3B2425C1 /* AppleVisitTests.swift */,
+				0E10585BE833867CE499E6A3 /* AudioContentTests.swift */,
+				81F50104EA1BD7666C18A45B /* BoundaryTests.swift */,
+				F6E6F8F5DEAED88CB3B77B94 /* EastFarmTests.swift */,
+				22231E45977025C43BEF659A /* GameLogicTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		BAEB3498A4BAE30FBB86F45B /* StoreKitTests */ = {
+			isa = PBXGroup;
+			children = (
+				F861A23DEB55CE16D04831D9 /* AllGames.storekit */,
+				E37B973B3D4E48332A32BBF7 /* GameAccessTests.swift */,
+			);
+			path = StoreKitTests;
+			sourceTree = "<group>";
+		};
+		CCE54E59A5E6E53232602D67 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				B1F7166703663CC28C4BB1A6 /* AnimalIllustrationView.swift */,
+				58B4EB10F57F6036F1C45058 /* EastFarmView.swift */,
+				317B386B664A7E049392B9AE /* EastGameView.swift */,
+				9EC4C5C2720F091206F1E5B3 /* MainMenuView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		D298CEEDA3585D553C2489C6 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				753A4F7C21C47E626825FB14 /* GameAccess.swift */,
+				2FB63F30AE685305747AF299 /* Info.plist */,
+				E268EE644E9F292984910A24 /* MijnKleineBoerderijApp.swift */,
+				70D1FA95555D550B0FACCC76 /* InfoPlist.strings */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		EEE7C7C36FD6FA5BC237E02E /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				7740D4AA338C86CBC761BE18 /* AnimalArtworkCatalog.swift */,
+				895AD657044A4662FCFA052B /* AppleVisit.swift */,
+				0ACC5737101A1B1C7CE82C0F /* AudioCue.swift */,
+				A57EA98822E32E280E0F020F /* AudioManager.swift */,
+				6F08BD0DE32C7B52FEA82008 /* EastFarm.swift */,
+				42D4F2ADC9AF3986FD8D59C9 /* GameLogic.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		F5A0F9BB2C82342A9696A15B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1B5ED397C58E10953724AAC0 /* FarmStoreKitTests.xctest */,
+				DD0A70BB1FEFEC1E0949C5D6 /* FarmTests.xctest */,
+				BBCFA8528F8D0295B7C5D8A0 /* TomsLittleFarm.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FF327CA2BE9195396DF54652 /* World */ = {
+			isa = PBXGroup;
+			children = (
+				6DBE19FBAB4671248C841D62 /* AnimalArtworkStore.swift */,
+				206742768135444CD8773864 /* AnimalRenderer.swift */,
+				76118EDB882B4C5C9C536A47 /* AppleGameArtwork.swift */,
+				E09AE7E82CBF62EC4B61A078 /* EggGameArtwork.swift */,
+				3144D7B27D27E89131C9843D /* FarmWorldScene.swift */,
+			);
+			path = World;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A78A4DEF822192415EB8D620 /* FarmTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F56EB0AA6DEEA2F7BB57C7A3 /* Build configuration list for PBXNativeTarget "FarmTests" */;
+			buildPhases = (
+				A0CB01934CC67287BE3A9C1A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4A43F92B0BE500BA3265EF13 /* PBXTargetDependency */,
+			);
+			name = FarmTests;
+			packageProductDependencies = (
+			);
+			productName = FarmTests;
+			productReference = DD0A70BB1FEFEC1E0949C5D6 /* FarmTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DB81410FB0BDC4173897DA03 /* FarmStoreKitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A9355E4FF4F538233FF3597 /* Build configuration list for PBXNativeTarget "FarmStoreKitTests" */;
+			buildPhases = (
+				EE37103ABF0766587DF6AFEA /* Sources */,
+				DD0F0AEEC99E6D53ADC1B6D7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3265E2BE9D61E1E74BC832AB /* PBXTargetDependency */,
+			);
+			name = FarmStoreKitTests;
+			packageProductDependencies = (
+			);
+			productName = FarmStoreKitTests;
+			productReference = 1B5ED397C58E10953724AAC0 /* FarmStoreKitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EBF93AA7EA7DFB9BDE39CAC3 /* TomsLittleFarm */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAC88531A2B0BC6BFF0DD89C /* Build configuration list for PBXNativeTarget "TomsLittleFarm" */;
+			buildPhases = (
+				41E81DB9D81CCA93AE5DED36 /* Sources */,
+				9862349545C322312348459C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TomsLittleFarm;
+			packageProductDependencies = (
+			);
+			productName = TomsLittleFarm;
+			productReference = BBCFA8528F8D0295B7C5D8A0 /* TomsLittleFarm.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0E9676E757F7AFC035064F59 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					A78A4DEF822192415EB8D620 = {
+						DevelopmentTeam = 6PX6WJMG9F;
+					};
+					DB81410FB0BDC4173897DA03 = {
+						DevelopmentTeam = 6PX6WJMG9F;
+					};
+					EBF93AA7EA7DFB9BDE39CAC3 = {
+						DevelopmentTeam = 6PX6WJMG9F;
+					};
+				};
+			};
+			buildConfigurationList = 1D58F5C4C559172FCB14D51C /* Build configuration list for PBXProject "TomsLittleFarm" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				nl,
+			);
+			mainGroup = 83F706C5F27E4988187BAA40;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F5A0F9BB2C82342A9696A15B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EBF93AA7EA7DFB9BDE39CAC3 /* TomsLittleFarm */,
+				A78A4DEF822192415EB8D620 /* FarmTests */,
+				DB81410FB0BDC4173897DA03 /* FarmStoreKitTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9862349545C322312348459C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				458E8360294677AF9264BB21 /* Assets.xcassets in Resources */,
+				38D2F706E4BB2380503C0519 /* InfoPlist.strings in Resources */,
+				7D37CEF3BBAA8B3BB3E732CF /* PrivacyInfo.xcprivacy in Resources */,
+				02A0480EECC1C407A7167369 /* activities.json in Resources */,
+				A0ADB52BC4B98E827406041C /* ambience.wav in Resources */,
+				FFFAEEA4CCD62BA0CA482CEA /* animal-artwork.json in Resources */,
+				D09E80C772FB5A2D3FA08C34 /* animals.json in Resources */,
+				8B67AF829F40EA0FDF9B0469 /* apple-pop.wav in Resources */,
+				85BA5B5B4943333ADDD87C3F /* audio-sources.json in Resources */,
+				B500CC6FFB4DD3C47342FA09 /* barn-music.wav in Resources */,
+				D7C184523622BA2323980E21 /* bird.wav in Resources */,
+				4B001152CEB63AB41C866249 /* care-brush.wav in Resources */,
+				FDC37B700C52A3836172DEDC /* care-shower-loop.wav in Resources */,
+				4882B0D2480B80F4B1400F80 /* care-shower.wav in Resources */,
+				7FBD974CD748B0B1A19392DF /* care-sponge.wav in Resources */,
+				9558A01E3C4B535FCBDFCFF0 /* cat.wav in Resources */,
+				9BE706399069AC4E99DE0C14 /* chick-peeps.wav in Resources */,
+				A8F33D3A58521BEAB3C3319D /* chicken.wav in Resources */,
+				CCC5A96043F8CF078B57DA08 /* coop-ambience.wav in Resources */,
+				FCFE66A8F13218FC73C13D6B /* coop-animals.wav in Resources */,
+				114FCF9F91B0FDBD2598D3A7 /* cow.wav in Resources */,
+				B598537E53FE6A52307C10CA /* dog.wav in Resources */,
+				8D8B026F2836064A9CEEB36D /* donkey.wav in Resources */,
+				0EE34EEA859A162150306654 /* duck.wav in Resources */,
+				AE8C61FF755B00CB94004557 /* error.wav in Resources */,
+				ED82A4FD142937C92C451E32 /* farm-animals.wav in Resources */,
+				F0A9E25E10645AC5999EDAE3 /* fence-hammer.wav in Resources */,
+				DF2BDFD7A2FB9973D25A9B40 /* fish-splash.wav in Resources */,
+				EF1818DC3B89A3DC47354B36 /* fly-buzz.wav in Resources */,
+				85796D7C39E81B495EAA25CE /* goat.wav in Resources */,
+				04631B7A533F3A856D99305D /* goose.wav in Resources */,
+				AE247DD439FC2E90463E1A89 /* growth.wav in Resources */,
+				3BBFFEC7BED46102BD57FD2E /* hammer-tap.wav in Resources */,
+				26D44636ACB354C5DCACED42 /* horse.wav in Resources */,
+				8DFE2778E5AE55CF829EF398 /* mouse-squeak.wav in Resources */,
+				209DED27A9A9E8159C9B5A6B /* munch.wav in Resources */,
+				2F4173B67D3428F09822C63E /* orchard-watering.wav in Resources */,
+				B39FBBB5B7C4A9B6C51D2743 /* pig.wav in Resources */,
+				BED746F7811657F2BA04A86D /* rabbit-eat.wav in Resources */,
+				097F62258D6E973F8286C821 /* rabbit.wav in Resources */,
+				F5A1AE8C7B32BBD48CFD3EAC /* sheep.wav in Resources */,
+				8B0A85812C245654B1FE5D17 /* stream-water.wav in Resources */,
+				94823624A8753D55BF580D87 /* success.wav in Resources */,
+				3543AD54D26BC03BEF59A1D0 /* swipe.wav in Resources */,
+				70949683898A1A889153B7D7 /* tractor-engine.wav in Resources */,
+				E9BD457DE2EEF133F2B7C8A9 /* tractor-horn.wav in Resources */,
+				07F663C21D0AF5C709483EC5 /* tractor-idle.wav in Resources */,
+				7931EDBF76B0E3483916F2C8 /* voices in Resources */,
+				2A3A916FE4F0B920A4A95FBF /* watering.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD0F0AEEC99E6D53ADC1B6D7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6509E2E7768C518D3E8A06FC /* AllGames.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		41E81DB9D81CCA93AE5DED36 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C3589BB3550DC0F16E2E51EC /* AnimalArtworkCatalog.swift in Sources */,
+				78866D7943C00DDACF7C8BB7 /* AnimalArtworkStore.swift in Sources */,
+				B8115D3AB5740797FF782B20 /* AnimalIllustrationView.swift in Sources */,
+				C79FC6E42276373E695A5573 /* AnimalRenderer.swift in Sources */,
+				2F6DCCA57EB563587A7E55CF /* AppleGameArtwork.swift in Sources */,
+				C7918462F29ACF37DD924CA4 /* AppleVisit.swift in Sources */,
+				66D079A43C63F98FD01AD74A /* AudioCue.swift in Sources */,
+				D67AC46FD2B5A44773B221F0 /* AudioManager.swift in Sources */,
+				4F7F6BDCF5C06F8DC0D5D340 /* EastFarm.swift in Sources */,
+				0574DF25F50F3318CCC7DED2 /* EastFarmView.swift in Sources */,
+				0D85DBF0CFA9C3D7FA069326 /* EastGameView.swift in Sources */,
+				D8A922DC6794EE630BFB4BD1 /* EggGameArtwork.swift in Sources */,
+				63B3850E01F73692836AC7FC /* FarmWorldScene.swift in Sources */,
+				89BF8051BE0F9E6218776299 /* GameAccess.swift in Sources */,
+				A2061DE57804C0D0EB23CC36 /* GameLogic.swift in Sources */,
+				E9751ABCFDDC0510CF4AA838 /* MainMenuView.swift in Sources */,
+				FC1EE58C4DF0FD041B869B8F /* MijnKleineBoerderijApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A0CB01934CC67287BE3A9C1A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5F25F8975331456701D42302 /* AppleVisitTests.swift in Sources */,
+				2CAA1984230A7989A3188B72 /* AudioContentTests.swift in Sources */,
+				60332FFAC52AC0F2B1576EF0 /* BoundaryTests.swift in Sources */,
+				99A1FACC77512C32179641D5 /* EastFarmTests.swift in Sources */,
+				7BFD3CE5F3D42860F9F89774 /* GameLogicTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE37103ABF0766587DF6AFEA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				02109FF136B724BBEBAFC4DB /* GameAccessTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3265E2BE9D61E1E74BC832AB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EBF93AA7EA7DFB9BDE39CAC3 /* TomsLittleFarm */;
+			targetProxy = E4BEB708FE5BC68CD1E7E4B9 /* PBXContainerItemProxy */;
+		};
+		4A43F92B0BE500BA3265EF13 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EBF93AA7EA7DFB9BDE39CAC3 /* TomsLittleFarm */;
+			targetProxy = 934C72FFBF6E184A8178DB80 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		70D1FA95555D550B0FACCC76 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				70CDD19199B9D8BEBADC349D /* en */,
+				F6F8794D26109D12124E3148 /* nl */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		0C7201795DCBB40E1FBBA9BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 6PX6WJMG9F;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0C9F30DD9A13C68A68F3910C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 6PX6WJMG9F;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		19B3ED61FA916296BA92928F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = nl.tomsfarm.FarmTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TomsLittleFarm.app/TomsLittleFarm";
+			};
+			name = Debug;
+		};
+		1DCBD660D48840FADC3EA880 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = nl.tomsfarm.FarmStoreKitTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TomsLittleFarm.app/TomsLittleFarm";
+			};
+			name = Debug;
+		};
+		5E0B29AA2B8CF77575FA6BEA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = nl.tomsfarm.FarmStoreKitTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TomsLittleFarm.app/TomsLittleFarm";
+			};
+			name = Release;
+		};
+		96CD90D7C20C7897D9B75E31 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nl.tomslittlefarm.app;
+				PRODUCT_MODULE_NAME = MijnKleineBoerderij;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		ED34405AB85A9A395123F5AD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nl.tomslittlefarm.app;
+				PRODUCT_MODULE_NAME = MijnKleineBoerderij;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EECAFFFD371D403ACEE7515D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = nl.tomsfarm.FarmTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TomsLittleFarm.app/TomsLittleFarm";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A9355E4FF4F538233FF3597 /* Build configuration list for PBXNativeTarget "FarmStoreKitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DCBD660D48840FADC3EA880 /* Debug */,
+				5E0B29AA2B8CF77575FA6BEA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1D58F5C4C559172FCB14D51C /* Build configuration list for PBXProject "TomsLittleFarm" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0C7201795DCBB40E1FBBA9BD /* Debug */,
+				0C9F30DD9A13C68A68F3910C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F56EB0AA6DEEA2F7BB57C7A3 /* Build configuration list for PBXNativeTarget "FarmTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				19B3ED61FA916296BA92928F /* Debug */,
+				EECAFFFD371D403ACEE7515D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FAC88531A2B0BC6BFF0DD89C /* Build configuration list for PBXNativeTarget "TomsLittleFarm" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96CD90D7C20C7897D9B75E31 /* Debug */,
+				ED34405AB85A9A395123F5AD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0E9676E757F7AFC035064F59 /* Project object */;
+}

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover Toms Little Farm, seven farm games for children aged 3 to 5 on iPhone and iPad.">
+  <title>Toms Little Farm · Play, care and explore</title>
+  <link rel="icon" href="../../Assets.xcassets/AppIcon.appiconset/AppIcon.png">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #243821;
+      --muted: #465942;
+      --cream: #fffaf0;
+      --paper: #fffdf8;
+      --green: #315e35;
+      --line: #dfdfc8;
+      --display: Georgia, serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--cream); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+    img, video { display: block; max-width: 100%; }
+    a { color: inherit; }
+    a:focus-visible, video:focus-visible { outline: 3px solid #a24018; outline-offset: 5px; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2, h3 { font-family: var(--display); line-height: 1.05; }
+    h2 { font-size: clamp(2.3rem, 5vw, 4rem); letter-spacing: -.045em; }
+
+    .wrap { width: min(100% - 3rem, 75rem); margin-inline: auto; }
+    .masthead { border-bottom: 1px solid var(--line); }
+    .masthead .wrap, .footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+    .brand { display: inline-flex; align-items: center; gap: .65rem; font-weight: 750; text-decoration: none; }
+    .brand img { width: 2.25rem; height: 2.25rem; border-radius: .55rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-weight: 650; }
+    nav a { text-decoration: none; }
+    nav a:hover, .footer a:hover { text-decoration: underline; text-underline-offset: .22em; }
+
+    .hero { display: grid; grid-template-columns: .78fr 1.22fr; align-items: center; gap: clamp(1.5rem, 4vw, 4rem); padding-block: clamp(2rem, 6vw, 5.5rem); }
+    .hero .platform { color: var(--green); font-weight: 750; margin-bottom: .85rem; }
+    h1 { font-size: clamp(3.35rem, 7vw, 6.4rem); letter-spacing: -.075em; }
+    .hero p:not(.platform) { color: var(--muted); font-size: clamp(1.075rem, 2vw, 1.24rem); max-width: 32ch; margin-block: 1.25rem 1.65rem; }
+    .button { display: inline-block; padding: .75rem 1.2rem; border-radius: 100vw; background: var(--green); color: white; text-decoration: none; font-weight: 750; }
+    .button:hover { background: #244929; }
+    .hero-image { overflow: hidden; border-radius: 1.35rem; border: .4rem solid var(--paper); background: #b5dded; box-shadow: 0 18px 40px #34442f24; }
+    .hero-image img { width: 100%; height: auto; }
+
+    .games { padding-block: clamp(2.5rem, 6vw, 5rem); border-block: 1px solid var(--line); background: #edf2dc; }
+    .games h2 { margin-bottom: 1.5rem; }
+    .game-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.15rem; }
+    .game { overflow: hidden; min-width: 0; border-radius: 1rem; border: 1px solid #d6dfc6; background: var(--paper); }
+    .game img { width: 100%; height: auto; aspect-ratio: 2622 / 1206; background: #222; }
+    .game div { padding: .9rem 1rem 1.05rem; }
+    .game h3 { font-size: 1.45rem; }
+    .game p { margin-top: .35rem; color: var(--muted); }
+    .game:first-child { grid-column: span 2; display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; background: #f8e6b8; }
+    .game:first-child img { height: 100%; object-fit: cover; }
+    .game:first-child h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
+
+    .preview { display: grid; grid-template-columns: .65fr 1.35fr; align-items: center; gap: clamp(1rem, 5vw, 4rem); padding-block: clamp(2.5rem, 6vw, 5rem); }
+    .preview video { width: 100%; aspect-ratio: 1920 / 886; background: #111; border-radius: 1rem; }
+    .parents { padding-block: clamp(2.5rem, 5vw, 4rem); background: #254528; color: #fffdf4; }
+    .parents .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 1.5rem; }
+    .parents h3 { font-size: 1.4rem; }
+    .parent-details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem; }
+    .parent-details p { margin-top: .35rem; color: #f0f3e4; }
+    .footer a { text-decoration: none; }
+
+    @media (max-width: 51rem) {
+      .hero, .preview, .parents .wrap { grid-template-columns: 1fr; }
+      .game-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 34rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .masthead .wrap { align-items: flex-start; flex-direction: column; }
+      .game-grid, .game:first-child, .parent-details { grid-template-columns: 1fr; }
+      .game:first-child { grid-column: auto; }
+      .game:first-child img { height: auto; }
+      .footer .wrap { flex-wrap: wrap; }
+    }
+
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="#top">
+        <img src="../../Assets.xcassets/AppIcon.appiconset/AppIcon.png" alt="" width="36" height="36">
+        Toms Little Farm
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#games">Games</a>
+        <a href="#parents">For parents</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="title">
+      <div>
+        <p class="platform">Ages 3–5 · iPhone and iPad</p>
+        <h1 id="title">Toms Little Farm</h1>
+        <p>Drive the tractor, feed the animals and catch apples. Explore seven farm games with spoken instructions.</p>
+        <a class="button" href="#preview">Watch the game preview</a>
+      </div>
+      <div class="hero-image">
+        <img src="../../Assets.xcassets/FarmMapBackground.imageset/FarmMapBackground.png" alt="A farm with a red barn, tractor, vegetable garden, chicken coop and apple tree" width="1586" height="992" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="games" id="games" aria-labelledby="games-title">
+      <div class="wrap">
+        <h2 id="games-title">Seven farm games</h2>
+        <div class="game-grid">
+          <article class="game">
+            <img src="../AppStore/iPhone-6.3/02-tractor.png" alt="A red tractor carrying a hay bale on its trailer" width="2622" height="1206" loading="lazy">
+            <div><h3>Drive the tractor</h3><p>Drive across the field and bring hay bales to the barn.</p></div>
+          </article>
+          <article class="game">
+            <img src="../AppStore/iPhone-6.3/06-dieren-voeren.png" alt="A farm animal with different kinds of food" width="2622" height="1206" loading="lazy">
+            <div><h3>Feed the animals</h3><p>Choose the food each animal likes.</p></div>
+          </article>
+          <article class="game">
+            <img src="../AppStore/iPhone-6.3/07-lekker-schoon.png" alt="A farm animal in the barn with grooming tools" width="2622" height="1206" loading="lazy">
+            <div><h3>Wash and brush</h3><p>Use a sponge, brush or shower to care for the animals.</p></div>
+          </article>
+          <article class="game">
+            <img src="../AppStore/iPhone-6.3/08-wie-hoor-je.png" alt="Animals to choose from in the sound game" width="2622" height="1206" loading="lazy">
+            <div><h3>Whose sound is it?</h3><p>Listen to the sound and tap the matching animal.</p></div>
+          </article>
+          <article class="game">
+            <img src="../AppStore/iPhone-6.3/04-moestuin.png" alt="Garden beds and tools in the vegetable garden" width="2622" height="1206" loading="lazy">
+            <div><h3>Vegetable garden</h3><p>Plant seeds, water them and harvest vegetables.</p></div>
+          </article>
+          <article class="game">
+            <img src="../AppStore/iPhone-6.3/05-kippenhok.png" alt="White and brown eggs in nests beside a basket" width="2622" height="1206" loading="lazy">
+            <div><h3>Collect eggs</h3><p>Collect white or brown eggs and hear them counted aloud.</p></div>
+          </article>
+          <article class="game">
+            <img src="../AppStore/iPhone-6.3/03-appels-vangen.png" alt="An apple tree with a basket for catching apples" width="2622" height="1206" loading="lazy">
+            <div><h3>Catch apples</h3><p>Move the basket under falling apples and water the tree.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="preview wrap" id="preview" aria-labelledby="video-title">
+      <h2 id="video-title">A look around the farm</h2>
+      <video controls playsinline preload="none" aria-labelledby="video-title" poster="../AppStore/iPhone-6.3/01-boerderijkaart.png">
+        <source src="../AppStore/app-preview-iphone.mp4" type="video/mp4">
+        <a href="../AppStore/app-preview-iphone.mp4">Open the game preview</a>
+      </video>
+    </section>
+
+    <section class="parents" id="parents" aria-labelledby="parents-title">
+      <div class="wrap">
+        <h2 id="parents-title">For parents</h2>
+        <div class="parent-details">
+          <div><h3>Play at your own pace</h3><p>Every game is available right away. Spoken instructions help your child get started.</p></div>
+          <div><h3>Play offline</h3><p>The games work offline and have no ads, accounts, subscriptions or in-app purchases.</p></div>
+          <div><h3>Sound your way</h3><p>Adjust voices, game effects and background sounds separately in the parent area.</p></div>
+          <div><h3>Progress stays on your device</h3><p>The app saves sound preferences and progress in some games locally.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Toms Little Farm</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

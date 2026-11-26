@@ -1,0 +1,193 @@
+[
+  {
+    "id": "cow",
+    "name": "Koe",
+    "illustration": "cow",
+    "sound": "cow",
+    "foods": [
+      "hay"
+    ],
+    "activities": [
+      "feed",
+      "care",
+      "sounds"
+    ],
+    "idleDuration": 1.3
+  },
+  {
+    "id": "pig",
+    "name": "Varken",
+    "illustration": "pig",
+    "sound": "pig",
+    "foods": [
+      "grain",
+      "carrot",
+      "apple",
+      "tomato"
+    ],
+    "activities": [
+      "feed",
+      "care",
+      "sounds"
+    ],
+    "idleDuration": 1.4000000000000001
+  },
+  {
+    "id": "sheep",
+    "name": "Schaap",
+    "illustration": "sheep",
+    "sound": "sheep",
+    "foods": [
+      "hay"
+    ],
+    "activities": [
+      "feed",
+      "care",
+      "sounds"
+    ],
+    "idleDuration": 1.5
+  },
+  {
+    "id": "chicken",
+    "name": "Kip",
+    "illustration": "chicken",
+    "sound": "chicken",
+    "foods": [
+      "grain",
+      "tomato"
+    ],
+    "activities": [
+      "feed",
+      "care",
+      "sounds"
+    ],
+    "idleDuration": 1.6
+  },
+  {
+    "id": "horse",
+    "name": "Paard",
+    "illustration": "horse",
+    "sound": "horse",
+    "foods": [
+      "hay",
+      "apple",
+      "carrot"
+    ],
+    "activities": [
+      "feed",
+      "care",
+      "sounds"
+    ],
+    "idleDuration": 1.7000000000000002
+  },
+  {
+    "id": "rabbit",
+    "name": "Konijn",
+    "illustration": "rabbit",
+    "sound": "rabbit",
+    "foods": [
+      "hay",
+      "carrot"
+    ],
+    "activities": [
+      "feed",
+      "care",
+      "sounds"
+    ],
+    "idleDuration": 1.8
+  },
+  {
+    "id": "goat",
+    "name": "Geit",
+    "illustration": "goat",
+    "sound": "goat",
+    "foods": [
+      "hay",
+      "apple"
+    ],
+    "activities": [
+      "feed",
+      "care",
+      "sounds"
+    ],
+    "idleDuration": 1.9000000000000001
+  },
+  {
+    "id": "duck",
+    "name": "Eend",
+    "illustration": "duck",
+    "sound": "duck",
+    "foods": [
+      "grain"
+    ],
+    "activities": [
+      "feed",
+      "care",
+      "sounds"
+    ],
+    "idleDuration": 2.0
+  },
+  {
+    "id": "goose",
+    "name": "Gans",
+    "illustration": "goose",
+    "sound": "goose",
+    "foods": [
+      "grain",
+      "peas"
+    ],
+    "activities": [
+      "feed",
+      "care",
+      "sounds"
+    ],
+    "idleDuration": 1.4
+  },
+  {
+    "id": "donkey",
+    "name": "Ezel",
+    "illustration": "donkey",
+    "sound": "donkey",
+    "foods": [
+      "hay",
+      "carrot"
+    ],
+    "activities": [
+      "feed",
+      "care",
+      "sounds"
+    ],
+    "idleDuration": 1.5499999999999998
+  },
+  {
+    "id": "dog",
+    "name": "Hond",
+    "illustration": "dog",
+    "sound": "dog",
+    "foods": [
+      "dogFood"
+    ],
+    "activities": [
+      "feed",
+      "care",
+      "sounds"
+    ],
+    "idleDuration": 1.7
+  },
+  {
+    "id": "cat",
+    "name": "Kat",
+    "illustration": "cat",
+    "sound": "cat",
+    "foods": [
+      "catFood",
+      "fish"
+    ],
+    "activities": [
+      "feed",
+      "care",
+      "sounds"
+    ],
+    "idleDuration": 1.8499999999999999
+  }
+]
