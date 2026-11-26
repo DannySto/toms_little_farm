@@ -39,7 +39,7 @@ struct AudioContentTests {
         }
     }
 
-    @Test(arguments: [FarmLanguage.dutch, .english])
+    @Test(arguments: [FarmLanguage.dutch, .english, .spanish])
     func allVoiceClipsAreBundledDecodableAndAudible(language: FarmLanguage) throws {
         for line in VoiceLine.allCases {
             let recording = line.recording(in: language)

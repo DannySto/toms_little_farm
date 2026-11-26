@@ -158,7 +158,7 @@ struct GameContainerView: View {
                                     .contentShape(Rectangle())
                             }
                             .buttonStyle(.plain)
-                            .accessibilityLabel((language == .english) ? (isPig ? "Pig" : "Lamb") : (isPig ? "Varken" : "Lammetje"))
+                            .accessibilityLabel(language == .spanish ? (isPig ? "Cerdo" : "Cordero") : ((language == .english) ? (isPig ? "Pig" : "Lamb") : (isPig ? "Varken" : "Lammetje")))
                             .accessibilityIdentifier("farmAnimal-\(sound)")
                             .position(x: x * sx, y: 557 * sy)
                         }
@@ -171,7 +171,7 @@ struct GameContainerView: View {
                                 .contentShape(Rectangle())
                         }
                         .buttonStyle(.plain)
-                        .accessibilityLabel((language == .english) ? "Farmer" : "Boer")
+                        .accessibilityLabel(language == .spanish ? "Granjero" : ((language == .english) ? "Farmer" : "Boer"))
                         .accessibilityIdentifier("farmFarmer")
                         .position(x: board.width * (format == .original ? 0.38 : 0.40), y: board.height * 0.81)
                         FarmArrow(east: true, english: (language == .english), action: tapMapArrow)
@@ -186,7 +186,7 @@ struct GameContainerView: View {
             .accessibilityElement(children: .contain)
             .accessibilityHidden(showingEast || settling)
             if onMainMap, game == nil {
-                EastMapView(english: (language == .english),
+                EastMapView(language: language,
                             isLocked: { !access.allows(.eastern($0)) }, back: tapMapArrow,
                             open: {
                                 guard acceptsMapTap, canOpen(.eastern($0)) else { return }
@@ -364,6 +364,7 @@ struct ParentAreaView: View {
                                 .tag(FarmLanguagePreference.automatic)
                             Text("Nederlands").tag(FarmLanguagePreference.dutch)
                             Text("English").tag(FarmLanguagePreference.english)
+                            Text("Español").tag(FarmLanguagePreference.spanish)
                         }
                         .pickerStyle(.menu)
                         .accessibilityIdentifier("farmLanguagePicker")
@@ -549,7 +550,7 @@ struct ParentAreaView: View {
         endpoint.scheme = "https"
         endpoint.host = "itunes.apple.com"
         endpoint.path = "/lookup"
-        let country = Locale.current.region?.identifier.lowercased() ?? (language == .dutch ? "nl" : "us")
+        let country = Locale.current.region?.identifier.lowercased() ?? (language == .dutch ? "nl" : (language == .spanish ? "es" : "us"))
         endpoint.queryItems = [URLQueryItem(name: "bundleId", value: bundleID),
                                URLQueryItem(name: "country", value: country)]
         guard let url = endpoint.url else { return }

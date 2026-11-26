@@ -42,6 +42,7 @@ public enum VoiceLine: String, CaseIterable, Sendable {
         switch language {
         case .dutch: (rawValue, "voices")
         case .english: (englishRecordingName, "voices/en")
+        case .spanish: (spanishRecordingName, "voices/es")
         }
     }
 
@@ -74,6 +75,38 @@ public enum VoiceLine: String, CaseIterable, Sendable {
         case .two: "two"
         case .three: "three"
         case .four: "four"
+        }
+    }
+
+    private var spanishRecordingName: String {
+        switch self {
+        case .greeting: "hola-quieres-jugar"
+        case .feed: "que-como"
+        case .wash: "lavar"
+        case .brush: "cepillar"
+        case .rinse: "enjuagar"
+        case .animalQuiz: "que-animal-oyes"
+        case .wellDone: "bien-hecho"
+        case .excellent: "lo-has-hecho-genial"
+        case .takeHayToBarn: "lleva-la-bala-de-heno"
+        case .catchApples: "atrapa-las-manzanas"
+        case .waterTree: "riega-el-arbol"
+        case .barnWelcome: "bienvenido-al-granero"
+        case .plantSeeds: "planta-las-semillas"
+        case .waterSeeds: "riega-las-semillas"
+        case .harvestVegetables: "pon-las-verduras-en-la-cesta"
+        case .whiteEgg: "busca-el-huevo-blanco"
+        case .brownEgg: "busca-el-huevo-marron"
+        case .twoWhiteEggs: "busca-los-dos-huevos-blancos"
+        case .threeWhiteEggs: "busca-los-tres-huevos-blancos"
+        case .fourWhiteEggs: "busca-los-cuatro-huevos-blancos"
+        case .twoBrownEggs: "busca-los-dos-huevos-marrones"
+        case .threeBrownEggs: "busca-los-tres-huevos-marrones"
+        case .fourBrownEggs: "busca-los-cuatro-huevos-marrones"
+        case .one: "uno"
+        case .two: "dos"
+        case .three: "tres"
+        case .four: "cuatro"
         }
     }
 

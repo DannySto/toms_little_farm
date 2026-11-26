@@ -133,6 +133,13 @@ struct EastGameView: View {
     }
 
     private enum Feedback: String {
+        var spanishText: String {
+            switch self {
+            case .tryAgain: "¡Prueba en otro sitio!"
+            case .found: "¡Has encontrado al conejito!"
+            case .success: "¡Bien hecho!"
+            }
+        }
         case tryAgain = "try-again"
         case found, success
 
@@ -144,6 +151,8 @@ struct EastGameView: View {
             }
         }
     }
+
+    // Spanish feedback uses the same state transitions as the existing languages.
 
     private static let waitingSheep = [CGPoint(x: 74, y: 404), CGPoint(x: 92, y: 490), CGPoint(x: 73, y: 572)]
     private let animalSounds = ["chicken", "cow", "sheep", "pig", "goat", "dog", "cat", "horse", "donkey", "goose", "bird"]
@@ -226,7 +235,7 @@ struct EastGameView: View {
         }
         .onChange(of: feedback) { _, value in
             if let value, game == .families {
-                AudioManager.shared.enqueue([narration("east-" + value.rawValue, value.text(english))])
+                AudioManager.shared.enqueue([narration("east-" + value.rawValue, language == .spanish ? value.spanishText : value.text(english))])
             }
         }
         .task(id: celebrating) {
@@ -262,10 +271,10 @@ struct EastGameView: View {
                     .background(.white, in: Capsule())
             }
             .buttonStyle(.plain)
-            .accessibilityLabel(english ? "Back to farm map" : "Terug naar de boerderijkaart")
+            .accessibilityLabel(language == .spanish ? "Volver al mapa de la granja" : (english ? "Back to farm map" : "Terug naar de boerderijkaart"))
             .accessibilityIdentifier("eastGameBack")
-            .accessibilityHint(game.title(english) + ". " + game.instruction(english))
-            .accessibilityValue(feedback?.text(english) ?? "")
+            .accessibilityHint(game.title(in: language) + ". " + game.instruction(in: language))
+            .accessibilityValue(feedback.map { language == .spanish ? $0.spanishText : $0.text(english) } ?? "")
             .position(x: 950 * unit, y: 95 * unit)
 
 
@@ -387,7 +396,7 @@ struct EastGameView: View {
             .allowsHitTesting(false)
         ForEach(0..<fencePlanks, id: \.self) { slot in
             if !placements.pieces.values.contains(slot) {
-                target(slot, name: numbered(english ? "Opening for a board" : "Plek voor een plank", slot),
+                target(slot, name: numbered(language == .spanish ? "Hueco para una tabla" : (english ? "Opening for a board" : "Plek voor een plank"), slot),
                        diameter: 119, unit: unit, hitHeight: 26) {
                     Capsule()
                         .strokeBorder(.white.opacity(0.9), style: StrokeStyle(lineWidth: 2 * unit, dash: [9 * unit]))
@@ -430,7 +439,7 @@ struct EastGameView: View {
             let slot = placements.pieces[index]
             let point = slot.map(targetPoint) ?? home
             let fixed = slot.map { drivenNails.contains($0 * 2) && drivenNails.contains($0 * 2 + 1) } ?? false
-            piece(index, name: numbered(english ? "Board" : "Plank", index),
+            piece(index, name: numbered(language == .spanish ? "Tabla" : (english ? "Board" : "Plank"), index),
                   enabled: placements.pieces[index] == nil && !locked, point: point, unit: unit) {
                 sprite("Plank", width: 125, height: 21, unit: unit, preserveAspect: false)
                     .saturation(fixed ? 1 : 0.51)
@@ -453,7 +462,7 @@ struct EastGameView: View {
                 }
         }
         .buttonStyle(.plain)
-        .accessibilityLabel(english ? "Hammer" : "Hamer")
+        .accessibilityLabel(language == .spanish ? "Martillo" : (english ? "Hammer" : "Hamer"))
         .accessibilityAddTraits(hammerSelected ? .isSelected : [])
         .accessibilityIdentifier("fenceHammer")
         .disabled(locked && hammerDrag == nil)
@@ -532,7 +541,7 @@ struct EastGameView: View {
                     .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
-                .accessibilityLabel(numbered(english ? "Nail" : "Spijker", nail))
+                .accessibilityLabel(numbered(language == .spanish ? "Clavo" : (english ? "Nail" : "Spijker"), nail))
                 .accessibilityIdentifier("fenceNail-\(nail)")
                 .accessibilityAction { requestStrike(nail) }
                 .simultaneousGesture(LongPressGesture(minimumDuration: 0.42)
@@ -565,10 +574,10 @@ struct EastGameView: View {
                 sprite("SteppingStone", width: 54, height: 37, unit: unit)
                     .position(x: point.x * unit, y: point.y * unit)
                     .accessibilityElement(children: .ignore)
-                    .accessibilityLabel(english ? "Stone already in place" : "Steen ligt al op zijn plek")
+                    .accessibilityLabel(language == .spanish ? "Piedra ya colocada" : (english ? "Stone already in place" : "Steen ligt al op zijn plek"))
                     .accessibilityIdentifier("eastStarter-\(slot)")
             } else {
-                target(slot, name: numbered(english ? "Place in the water" : "Plek in het water", slot),
+                target(slot, name: numbered(language == .spanish ? "Lugar en el agua" : (english ? "Place in the water" : "Plek in het water"), slot),
                        diameter: 64, unit: unit, hitHeight: 42) {
                     Ellipse().strokeBorder(.white.opacity(0.93),
                                           style: StrokeStyle(lineWidth: 3 * unit, dash: [6 * unit]))
@@ -576,7 +585,7 @@ struct EastGameView: View {
                 }
             }
         }
-        target(bankSlot, name: english ? "Return to the bank" : "Terug naar de oever", diameter: 312, unit: unit) {
+        target(bankSlot, name: language == .spanish ? "Volver a la orilla" : (english ? "Return to the bank" : "Terug naar de oever"), diameter: 312, unit: unit) {
             Capsule().fill(.white.opacity(locked ? 0 : 0.40)).frame(width: 312 * unit, height: 65 * unit)
         }
         .accessibilityHidden(locked)
@@ -584,7 +593,7 @@ struct EastGameView: View {
             let bank = targetPoint(bankSlot)
             let home = CGPoint(x: bank.x + (CGFloat(index) - CGFloat(DuckCrossing.playerStones - 1) / 2) * 72, y: bank.y)
             let point = placements.pieces[index].map(targetPoint) ?? home
-            piece(index, name: numbered(english ? "Stepping stone" : "Stapsteen", index),
+            piece(index, name: numbered(language == .spanish ? "Piedra para cruzar" : (english ? "Stepping stone" : "Stapsteen"), index),
                   enabled: !locked, point: point, unit: unit) {
                 sprite("SteppingStone", width: 60, height: 43, unit: unit)
             }
@@ -669,7 +678,7 @@ struct EastGameView: View {
             }, including: enabled ? .all : .none)
         .disabled(!enabled)
         .accessibilityLabel(name)
-        .accessibilityHint(english ? "Select, then choose a destination." : "Kies dit voorwerp en tik daarna op de bestemming.")
+        .accessibilityHint(language == .spanish ? "Selecciona y luego elige un destino." : (english ? "Select, then choose a destination." : "Kies dit voorwerp en tik daarna op de bestemming."))
         .accessibilityAddTraits(selected == index ? .isSelected : [])
         .accessibilityIdentifier("eastPiece-\(index)")
         .position(x: point.x * unit + translation.width, y: point.y * unit + translation.height)
@@ -745,8 +754,8 @@ struct EastGameView: View {
                 saveFence()
                 if placements.pieces.count == fencePlanks {
                     AudioManager.shared.enqueue([praise, narration(
-                        english ? "hammer-the-nail-in-with-the-hammer" : "sla-de-spijker-met-de-hamer-vast",
-                        english ? "Hammer the nail in with the hammer." : "Sla de spijker met de hamer vast.")])
+                        language == .spanish ? "clava-el-clavo" : (english ? "hammer-the-nail-in-with-the-hammer" : "sla-de-spijker-met-de-hamer-vast"),
+                        language == .spanish ? "Clava el clavo con el martillo." : (english ? "Hammer the nail in with the hammer." : "Sla de spijker met de hamer vast."))])
                 }
             case .ducklings:
                 if slot == bankSlot { placements.returnToTray(index); return }
@@ -1042,7 +1051,7 @@ struct EastGameView: View {
     }
 
     private var instructionCue: AudioCue {
-        game == .bunny ? .optionalVoice(game.voiceFile(english)) : narration(game.voiceFile(english), game.instruction(english))
+        game == .bunny ? .optionalVoice(game.voiceFile(in: language)) : narration(game.voiceFile(in: language), game.instruction(in: language))
     }
     private var praise: AudioCue { .voice(.wellDone) }
 
@@ -1050,10 +1059,10 @@ struct EastGameView: View {
         let opening: [AudioCue]
         switch game {
         case .ducklings:
-            opening = [.optionalVoice(EastGame.ducklingsOpeningVoiceFile(english)), .pause(0.25)]
+            opening = [.optionalVoice(EastGame.ducklingsOpeningVoiceFile(in: language)), .pause(0.25)]
         case .fence:
-            opening = [narration(english ? "can-you-fix-the-fence" : "kan-je-het-hek-maken",
-                                 english ? "Can you fix the fence?" : "Kan je het hek maken?"), .pause(0.25)]
+            opening = [narration(language == .spanish ? "puedes-arreglar-la-valla" : (english ? "can-you-fix-the-fence" : "kan-je-het-hek-maken"),
+                                 language == .spanish ? "¿Puedes arreglar la valla?" : (english ? "Can you fix the fence?" : "Kan je het hek maken?")), .pause(0.25)]
         default:
             opening = []
         }
@@ -1061,18 +1070,21 @@ struct EastGameView: View {
     }
 
     private func narration(_ file: String, _ text: String) -> AudioCue {
-        .narration(file: file, text: text, language: english ? "en-GB" : "nl-NL")
+        .narration(file: file, text: text, language: language.speechCode)
     }
 
     private func parentName(_ id: Int) -> String {
+        if language == .spanish { return ["Gallina", "Vaca", "Oveja", "Cerdo", "Cabra", "Perro", "Gato", "Caballo", "Burro", "Ganso", "Pájaro"][id] }
         (english ? ["Hen", "Cow", "Sheep", "Pig", "Goat", "Dog", "Cat", "Horse", "Donkey", "Goose", "Bird"] : ["Kip", "Koe", "Schaap", "Varken", "Geit", "Hond", "Kat", "Paard", "Ezel", "Gans", "Vogel"])[id]
     }
 
     private func babyName(_ id: Int) -> String {
+        if language == .spanish { return ["Pollito", "Ternero", "Cordero", "Lechón", "Cabrito", "Cachorro", "Gatito", "Potro", "Burrito", "Ansarino", "Pajarito"][id] }
         (english ? ["Chick", "Calf", "Lamb", "Piglet", "Kid", "Puppy", "Kitten", "Foal", "Donkey foal", "Gosling", "Nestling"] : ["Kuiken", "Kalf", "Lam", "Biggetje", "Geitje", "Puppy", "Kitten", "Veulen", "Ezelveulen", "Ganzenkuiken", "Jong vogeltje"])[id]
     }
 
     private func hidingName(_ id: Int) -> String {
+        if language == .spanish { return ["Arbusto", "Bala de heno", "Cubo boca abajo", "Barril", "Roca"][id] }
         (english ? ["Bush", "Hay bale", "Upside-down bucket", "Barrel", "Rock"] : ["Struik", "Hooibaal", "Omgekeerde emmer", "Ton", "Rots"])[id]
     }
 

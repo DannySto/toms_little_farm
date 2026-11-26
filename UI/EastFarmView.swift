@@ -340,7 +340,8 @@ struct FarmMapBirdView: View {
 }
 
 struct EastMapView: View {
-    let english: Bool
+    let language: FarmLanguage
+    private var english: Bool { language == .english }
     let isLocked: (EastGame) -> Bool
     let back: () -> Void
     let open: (EastGame) -> Void
@@ -357,12 +358,12 @@ struct EastMapView: View {
                 Button {
                     open(game)
                 } label: {
-                    FarmMapMarker(title: game.title(english),
+                    FarmMapMarker(title: game.title(in: language),
                                   size: CGSize(width: widths[index] * xScale, height: 263 * yScale),
                                   unit: unit, isLocked: locked)
                 }
                 .buttonStyle(.plain)
-                .accessibilityValue(locked ? (english ? "Locked" : "Vergrendeld") : "")
+                .accessibilityValue(locked ? (language == .spanish ? "Bloqueado" : (english ? "Locked" : "Vergrendeld")) : "")
                 .accessibilityIdentifier("eastGame-\(game.id)")
                 .position(x: centers[index] * xScale, y: 336 * yScale)
             }

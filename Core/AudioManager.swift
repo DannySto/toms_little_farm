@@ -177,7 +177,7 @@ import OSLog
 
     private func voiceURL(_ name: String) -> URL? {
         return Bundle.main.url(forResource: name, withExtension: "mp3",
-                               subdirectory: preferences.language == .english ? "voices/en" : "voices")
+                               subdirectory: preferences.language.voiceDirectory)
     }
 
     func configure() {

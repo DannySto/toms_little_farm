@@ -80,8 +80,8 @@ public struct Animal: Codable, Identifiable, Equatable, Sendable {
     public let idleDuration: Double
 
     func name(in language: FarmLanguage) -> String {
-        guard language == .english else { return name }
-        return id.capitalized
+        if language == .spanish { return SpanishText.animalNames[id] ?? id.capitalized }
+        return language == .english ? id.capitalized : name
     }
 }
 public enum Food: String, CaseIterable, Codable, Sendable {
@@ -191,6 +191,10 @@ public struct EggBasket: Sendable {
     }
     public var instruction: String { instruction(in: .dutch) }
     func instruction(in language: FarmLanguage) -> String {
+        if language == .spanish {
+            let color = targetColor == .white ? "blanco" : "marrón"
+            return goal == 1 ? "Busca el huevo \(color)" : "Busca los \(SpanishText.number(goal)) huevos \(targetColor == .white ? "blancos" : "marrones")"
+        }
         if language == .english {
             return goal == 1 ? "Find the \(targetColor.rawValue) egg" : "Find the \(goal) \(targetColor.rawValue) eggs"
         }
@@ -386,29 +390,42 @@ struct AppStoreRelease: Decodable {
 enum FarmLanguage: String {
     case dutch = "nl"
     case english = "en"
+    case spanish = "es"
 
     static func automatic(for locale: Locale = .current) -> Self {
         switch locale.region?.identifier {
         case "NL", "BE", "SR", "AW", "CW", "SX", "BQ": return .dutch
-        case nil: return locale.language.languageCode?.identifier == "nl" ? .dutch : .english
+        case nil: return locale.language.languageCode?.identifier == "nl" ? .dutch : (locale.language.languageCode?.identifier == "es" ? .spanish : .english)
+        case "ES", "MX", "AR", "CO", "CL", "PE", "VE", "EC", "GT", "CU", "BO", "DO", "HN", "PY", "SV", "NI", "CR", "PA", "UY", "PR": return .spanish
         default: return .english
         }
     }
 
+    var voiceDirectory: String {
+        switch self {
+        case .dutch: "voices"
+        case .english: "voices/en"
+        case .spanish: "voices/es"
+        }
+    }
+
+    var speechCode: String { self == .dutch ? "nl-NL" : (self == .spanish ? "es-ES" : "en-GB") }
+
     func text(_ dutch: String, _ english: String) -> String {
-        self == .dutch ? dutch : english
+        self == .dutch ? dutch : (self == .spanish ? SpanishText.translate(english) : english)
     }
 }
 
 enum FarmLanguagePreference: String {
     static let storageKey = "farmLanguage"
-    case automatic, dutch, english
+    case automatic, dutch, english, spanish
 
     func resolved(for locale: Locale) -> FarmLanguage {
         switch self {
         case .automatic: .automatic(for: locale)
         case .dutch: .dutch
         case .english: .english
+        case .spanish: .spanish
         }
     }
 }

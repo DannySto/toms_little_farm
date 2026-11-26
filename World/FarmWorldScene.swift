@@ -566,7 +566,7 @@ import SpriteKit
         playOpeningCue([.voice(.barnWelcome)])
     }
     private var quizAccessibilityLabel: String {
-        language.text("Wie hoor je? Dieren: ", "What animal do you hear? Animals: ")
+        language == .spanish ? "¿Qué animal oyes? Animales: " : language.text("Wie hoor je? Dieren: ", "What animal do you hear? Animals: ")
             + choices.map { $0.name(in: language) }.joined(separator: ", ")
     }
 
@@ -791,10 +791,10 @@ import SpriteKit
         let remaining = feedingProgress.remaining(for: animal)
         (childNode(withName: "feedCounter/scoreNumber") as? SKLabelNode)?.text = String(remaining)
         let name = animal.name(in: language)
-        view?.accessibilityLabel = language.text(
+        view?.accessibilityLabel = (language == .spanish ? "Dar de comer a los animales. \(name). Quedan \(remaining). Comida: " : language.text(
             "Dieren voeren. \(name). Nog \(remaining). Voeding: ",
             "Feed the animals. \(name). \(remaining) left. Food: "
-        ) + feedingChoices.map { $0.title(in: language) }.joined(separator: ",")
+        )) + feedingChoices.map { $0.title(in: language) }.joined(separator: ",")
     }
 
     private func celebrateGameCompletion(confetti: Bool = false) {
@@ -879,7 +879,7 @@ import SpriteKit
 
     private func updateAppleScore() {
         (childNode(withName: "appleScore/scoreNumber") as? SKLabelNode)?.text = String(appleScore.caught)
-        var description = language.text("Appels vangen. Gevangen appels: \(appleScore.caught). Appels aan de boom: \(appleHarvest.remaining).", "Catch apples. Apples caught: \(appleScore.caught). Apples on the tree: \(appleHarvest.remaining).")
+        var description = language == .spanish ? "Atrapa manzanas. Manzanas atrapadas: \(appleScore.caught). Manzanas en el árbol: \(appleHarvest.remaining)." : language.text("Appels vangen. Gevangen appels: \(appleScore.caught). Appels aan de boom: \(appleHarvest.remaining).", "Catch apples. Apples caught: \(appleScore.caught). Apples on the tree: \(appleHarvest.remaining).")
         if appleHarvest.isWatering { description += language.text(" De boom krijgt water.", " The tree is being watered.") }
         else if appleHarvest.needsWater { description += language.text(" Geef de boomstam water met de gieter.", " Use the watering can to water the tree trunk.") }
         view?.accessibilityLabel = description
@@ -1095,10 +1095,10 @@ import SpriteKit
             case .ready: state = language.text("klaar om te oogsten", "ready to pick")
             case .harvested: state = language.text("geoogst", "harvested")
             }
-            return language.text("Vak \(number): \(state).", "Plot \(number): \(state).")
+            return language == .spanish ? "Parcela \(number): \(state)." : language.text("Vak \(number): \(state).", "Plot \(number): \(state).")
         }.joined(separator: " ")
         let seedCount = gardenSeeds.count
-        let seeds = language.text("\(seedCount) zaadjes op het schaaltje.", "\(seedCount) seeds on the tray.")
+        let seeds = language == .spanish ? "\(seedCount) semillas en la bandeja." : language.text("\(seedCount) zaadjes op het schaaltje.", "\(seedCount) seeds on the tray.")
         let bunny: String
         switch rabbitPhase {
         case .arriving: bunny = language.text("Het konijntje komt eraan.", "The bunny is coming.")
@@ -1581,7 +1581,7 @@ import SpriteKit
         let dirtCount = care.dirty.count
         view?.accessibilityLabel = "\(Activity.care.title(in: language)). \(animal.name(in: language)). "
             + careTool.instruction(in: language)
-            + language.text(" Nog \(dirtCount) vuile plekjes.", " \(dirtCount) dirty spots left.")
+            + (language == .spanish ? " Quedan \(dirtCount) manchas." : language.text(" Nog \(dirtCount) vuile plekjes.", " \(dirtCount) dirty spots left."))
     }
     private func playCareSound(at point: CGPoint) {
         guard careTool != .shower, careSoundRemaining <= 0, hypot(point.x - barnAnimalPoint.x, point.y - barnAnimalPoint.y) < 180 else { return }
@@ -1649,7 +1649,7 @@ import SpriteKit
             EggGameArtwork.fill(basket, color: eggs.targetColor, count: eggs.count)
         }
         let colors = eggs.colors.map { color in
-            language.text(color == .white ? "wit" : "bruin", color.rawValue)
+            language == .spanish ? (color == .white ? "blanco" : "marrón") : language.text(color == .white ? "wit" : "bruin", color.rawValue)
         }.joined(separator: ",")
         let instruction = eggs.instruction(in: language)
         let feedback: String
@@ -1659,15 +1659,17 @@ import SpriteKit
         case .collected(let count):
             let numbers = language.text("één twee drie vier vijf", "one two three four five").split(separator: " ")
             let word = numbers[count - 1].capitalized
-            feedback = count == 1
-                ? language.text("\(word) ei in het mandje", "\(word) egg in the basket")
-                : language.text("\(word) eieren in het mandje", "\(word) eggs in the basket")
+            feedback = language == .spanish
+                ? "\(word) \(count == 1 ? "huevo" : "huevos") en la cesta"
+                : (count == 1
+                    ? language.text("\(word) ei in het mandje", "\(word) egg in the basket")
+                    : language.text("\(word) eieren in het mandje", "\(word) eggs in the basket"))
         case .finished:
-            feedback = language.text("Alle \(eggs.targetColor.plural) eieren gevonden!", "You found all the \(eggs.targetColor.rawValue) eggs!")
+            feedback = language == .spanish ? "¡Has encontrado todos los huevos!" : language.text("Alle \(eggs.targetColor.plural) eieren gevonden!", "You found all the \(eggs.targetColor.rawValue) eggs!")
         case nil:
             feedback = ""
         }
-        view?.accessibilityLabel = language.text(
+        view?.accessibilityLabel = language == .spanish ? "Ronda \(eggRoundNumber). Nidos: \(colors). \(instruction) \(eggs.count) de \(eggs.goal) huevos en la cesta. Total: \(eggs.totalCollected). \(feedback)" : language.text(
             "Ronde \(eggRoundNumber). Nesten: \(colors). \(instruction) \(eggs.count) van \(eggs.goal) eieren in het mandje. Totaal: \(eggs.totalCollected). \(feedback)",
             "Round \(eggRoundNumber). Nests: \(colors). \(instruction). \(eggs.count) of \(eggs.goal) eggs in the basket. Total: \(eggs.totalCollected). \(feedback)"
         )
@@ -2359,7 +2361,7 @@ import SpriteKit
     }
 
     private func updateTractorAccessibility() {
-        view?.accessibilityLabel = language.text("Met de tractor. Hooibalen in de schuur: \(tractor.deliveredCount).", "Drive the tractor. Bales in the barn: \(tractor.deliveredCount).")
+        view?.accessibilityLabel = language == .spanish ? "Conduce el tractor. Balas de heno en el granero: \(tractor.deliveredCount)." : language.text("Met de tractor. Hooibalen in de schuur: \(tractor.deliveredCount).", "Drive the tractor. Bales in the barn: \(tractor.deliveredCount).")
             + (tractor.loaded ? language.text(" Hooibaal op de aanhanger.", " There is a bale on the trailer.") : "")
     }
 

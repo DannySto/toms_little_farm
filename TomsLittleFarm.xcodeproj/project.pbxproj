@@ -80,6 +80,7 @@
 		FCFE66A8F13218FC73C13D6B /* coop-animals.wav in Resources */ = {isa = PBXBuildFile; fileRef = 03017BC9956F18DB87A701B9 /* coop-animals.wav */; };
 		FDC37B700C52A3836172DEDC /* care-shower-loop.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6A710DEEAA4283A21411DC1C /* care-shower-loop.wav */; };
 		FFFAEEA4CCD62BA0CA482CEA /* animal-artwork.json in Resources */ = {isa = PBXBuildFile; fileRef = F432F84344E60B46C7D31695 /* animal-artwork.json */; };
+		F5FB8974EDF6A7DD977BAD2B /* SpanishText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4451AF42FF1ACEF381A1763D /* SpanishText.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -178,6 +179,8 @@
 		F8E388F9B75C50C8B7FFD399 /* care-shower.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "care-shower.wav"; sourceTree = "<group>"; };
 		F9038C9A19838D6639163443 /* watering.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = watering.wav; sourceTree = "<group>"; };
 		FF65A0E1ED949541D20B4D91 /* farm-animals.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "farm-animals.wav"; sourceTree = "<group>"; };
+		4451AF42FF1ACEF381A1763D /* SpanishText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpanishText.swift; sourceTree = "<group>"; };
+		A1E500000000000000000001 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -310,6 +313,7 @@
 				A57EA98822E32E280E0F020F /* AudioManager.swift */,
 				6F08BD0DE32C7B52FEA82008 /* EastFarm.swift */,
 				42D4F2ADC9AF3986FD8D59C9 /* GameLogic.swift */,
+				4451AF42FF1ACEF381A1763D /* SpanishText.swift */,
 			);
 			path = Core;
 			sourceTree = "<group>";
@@ -418,6 +422,7 @@
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				es,
 				Base,
 				en,
 				nl,
@@ -523,6 +528,7 @@
 				63B3850E01F73692836AC7FC /* FarmWorldScene.swift in Sources */,
 				89BF8051BE0F9E6218776299 /* GameAccess.swift in Sources */,
 				A2061DE57804C0D0EB23CC36 /* GameLogic.swift in Sources */,
+				F5FB8974EDF6A7DD977BAD2B /* SpanishText.swift in Sources */,
 				E9751ABCFDDC0510CF4AA838 /* MainMenuView.swift in Sources */,
 				FC1EE58C4DF0FD041B869B8F /* MijnKleineBoerderijApp.swift in Sources */,
 			);
@@ -569,6 +575,7 @@
 			children = (
 				70CDD19199B9D8BEBADC349D /* en */,
 				F6F8794D26109D12124E3148 /* nl */,
+				A1E500000000000000000001 /* es */,
 			);
 			name = InfoPlist.strings;
 			sourceTree = "<group>";

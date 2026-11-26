@@ -32,6 +32,14 @@ struct GameLogicTests {
         #expect(preferences.spokenInstructions)
     }
 
+    @Test func spanishInstructionsMatchRecordedPrompts() {
+        #expect(Activity.apples.title(in: .spanish) == "Atrapar manzanas")
+        #expect(EggBasket(targetColor: .brown, colors: [.brown, .brown]).instruction(in: .spanish) == "Busca los dos huevos marrones")
+        #expect(EastGame.fence.instruction(in: .spanish) == "Coloca las tablas en los huecos.")
+        #expect(VoiceLine.fourWhiteEggs.recording(in: .spanish).name == "busca-los-cuatro-huevos-blancos")
+        #expect(FarmLanguage.spanish.voiceDirectory == "voices/es")
+    }
+
     @Test func farmLanguageFollowsRegionUnlessOverridden() {
         let netherlands = Locale(identifier: "en_NL")
         let belgium = Locale(identifier: "fr_BE")
@@ -41,6 +49,8 @@ struct GameLogicTests {
         #expect(FarmLanguagePreference.automatic.resolved(for: unitedKingdom) == .english)
         #expect(FarmLanguagePreference.english.resolved(for: netherlands) == .english)
         #expect(FarmLanguagePreference.dutch.resolved(for: unitedKingdom) == .dutch)
+        #expect(FarmLanguagePreference.automatic.resolved(for: Locale(identifier: "es_ES")) == .spanish)
+        #expect(FarmLanguagePreference.spanish.resolved(for: netherlands) == .spanish)
     }
 
     @Test func eggInstructionsMatchLanguageColorAndCount() {

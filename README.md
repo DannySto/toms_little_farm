@@ -1,6 +1,6 @@
 # Toms Kleine Boederij
 
-Toms Kleine Boederij is een Nederlandstalig en Engelstalig boerderijspel voor iPhone en iPad met iOS 17 of nieuwer. De app is gratis te downloaden en Appels vangen is direct speelbaar. Eén eenmalige in-app aankoop ontgrendelt de andere tien spellen. SwiftUI verzorgt het menu en oudergedeelte. SpriteKit rendert de speelwereld.
+Toms Kleine Boederij is een Nederlandstalig, Engelstalig en Spaanstalig boerderijspel voor iPhone en iPad met iOS 17 of nieuwer. De app is gratis te downloaden en Appels vangen is direct speelbaar. Eén eenmalige in-app aankoop ontgrendelt de andere tien spellen. SwiftUI verzorgt het menu en oudergedeelte. SpriteKit rendert de speelwereld.
 
 ## Bouwen en starten
 

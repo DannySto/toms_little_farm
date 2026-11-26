@@ -22,6 +22,40 @@ enum EastGame: String, CaseIterable, Identifiable {
         }
     }
 
+    func title(in language: FarmLanguage) -> String {
+        guard language == .spanish else { return title(language == .english) }
+        return switch self {
+        case .families: "Crías y padres"
+        case .bunny: "El escondite"
+        case .fence: "Arregla la valla"
+        case .ducklings: "Ayuda a los patitos"
+        }
+    }
+
+    func instruction(in language: FarmLanguage) -> String {
+        guard language == .spanish else { return instruction(language == .english) }
+        return switch self {
+        case .families: "Lleva a cada cría con su mamá o su papá."
+        case .bunny: "Busca al conejito."
+        case .fence: "Coloca las tablas en los huecos."
+        case .ducklings: "Haz un camino de piedras por el agua."
+        }
+    }
+
+    static func ducklingsOpeningVoiceFile(in language: FarmLanguage) -> String {
+        language == .spanish ? "ayuda-a-los-patitos" : ducklingsOpeningVoiceFile(language == .english)
+    }
+
+    func voiceFile(in language: FarmLanguage) -> String {
+        guard language == .spanish else { return voiceFile(language == .english) }
+        return switch self {
+        case .families: "cada-cria"
+        case .bunny: "busca-el-conejito"
+        case .fence: "coloca-las-tablas"
+        case .ducklings: "haz-un-camino-de-piedras"
+        }
+    }
+
     static func ducklingsOpeningVoiceFile(_ english: Bool) -> String {
         english ? "can-you-help-the-ducklings-cross" : "kan-jij-de-eendjes-helpen-oversteken"
     }
