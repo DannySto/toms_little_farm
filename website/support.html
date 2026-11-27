@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Support for Toms Little Farm on iPhone and iPad.">
   <title>Support · Toms Little Farm</title>
+  <link rel="alternate" hreflang="en" href="support.html">
+  <link rel="alternate" hreflang="nl" href="nl/support.html">
+  <link rel="alternate" hreflang="es" href="es/support.html">
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <style>
     * { box-sizing: border-box; }
@@ -21,38 +24,28 @@
     h1 { margin: 0 0 1rem; font-size: clamp(2.5rem, 7vw, 4rem); }
     h2 { margin: 2rem 0 .5rem; font-size: 1.5rem; }
     p { margin: 0 0 .75rem; }
+
+    .language-switch { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: .6rem; }
+    .language-switch [aria-current="page"] { font-weight: 700; text-decoration-thickness: 2px; }
   </style>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <a class="brand" href="index.html">
-        <img src="assets/app-icon.png" alt="" width="36" height="36">
-        Toms Little Farm
-      </a>
-    </div>
-  </header>
-
+  <header><div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/app-icon.png" alt="" width="36" height="36">Toms Little Farm</a>
+    <nav class="language-switch" aria-label="Language"><a href="support.html" lang="en" aria-current="page">English</a> <a href="nl/support.html" lang="nl">Nederlands</a> <a href="es/support.html" lang="es">Español</a></nav>
+  </div></header>
   <main class="wrap">
     <h1>Support</h1>
-    <p><a href="es/support.html" lang="es">Soporte en español</a></p>
     <p>Need help with Toms Little Farm? These steps may help you get back to playing.</p>
-
     <h2>Sound or language</h2>
     <p>Open the parent settings to choose English, Dutch or Spanish and adjust spoken instructions, music, sound effects and background animal sounds. Also check your device volume.</p>
-
     <h2>Unlocking games</h2>
     <p>Catch Apples is free to play. The other ten games are available through a one-time in-app purchase. If you already bought the unlock, use Restore Purchases in the parent settings with the same Apple Account.</p>
-
     <h2>Updates</h2>
     <p>Open the parent settings and choose Check for Updates, or visit the App Store to see whether a newer version is available.</p>
-
     <h2>TestFlight feedback</h2>
     <p>If you are testing the app through TestFlight, send feedback there. Include your iPhone or iPad model, the game you were playing, and what happened just before the issue.</p>
   </main>
-
-  <footer>
-    <div class="wrap"><a href="index.html">Back to Toms Little Farm</a></div>
-  </footer>
+  <footer><div class="wrap"><a href="index.html">Back to Toms Little Farm</a></div></footer>
 </body>
 </html>

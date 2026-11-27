@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Elf boerderijspelletjes voor kinderen van 3–5 jaar op iPhone en iPad, met gesproken opdrachten in het Nederlands, Engels en Spaans.">
+  <title>Toms Kleine Boederij · Boerderijspelletjes voor kinderen van 3–5 jaar</title>
+  <link rel="alternate" hreflang="en" href="../index.html">
+  <link rel="alternate" hreflang="nl" href="index.html">
+  <link rel="alternate" hreflang="es" href="../es/index.html">
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #243821;
+      --muted: #465942;
+      --cream: #fffaf0;
+      --paper: #fffdf8;
+      --green: #315e35;
+      --line: #dfdfc8;
+      --display: Georgia, serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--cream); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid #a24018; outline-offset: 5px; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2, h3 { font-family: var(--display); line-height: 1.05; }
+    h2 { font-size: clamp(2.3rem, 5vw, 4rem); letter-spacing: -.045em; }
+
+    .wrap { width: min(100% - 3rem, 75rem); margin-inline: auto; }
+    .masthead { border-bottom: 1px solid var(--line); }
+    .masthead .wrap, .footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; }
+    .brand { display: inline-flex; align-items: center; gap: .65rem; font-weight: 750; text-decoration: none; }
+    .brand img { width: 2.25rem; height: 2.25rem; border-radius: .55rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-weight: 650; }
+    nav a { text-decoration: none; }
+    .language-switch { display: inline-flex; flex-wrap: wrap; gap: .7rem; border-left: 1px solid var(--line); padding-left: 1rem; }
+    .language-switch [aria-current="page"] { text-decoration: underline; text-underline-offset: .22em; }
+    nav a:hover, .footer a:hover { text-decoration: underline; text-underline-offset: .22em; }
+
+    .hero { display: grid; grid-template-columns: .78fr 1.22fr; align-items: center; gap: clamp(1.5rem, 4vw, 4rem); padding-block: clamp(2rem, 6vw, 5.5rem); }
+    .hero .platform { color: var(--green); font-weight: 750; margin-bottom: .85rem; }
+    h1 { font-size: clamp(3.35rem, 7vw, 6.4rem); letter-spacing: -.075em; }
+    .hero p:not(.platform) { color: var(--muted); font-size: clamp(1.075rem, 2vw, 1.24rem); max-width: 32ch; margin-block: 1.25rem 1.65rem; }
+    .button { display: inline-block; padding: .75rem 1.2rem; border-radius: 100vw; background: var(--green); color: white; text-decoration: none; font-weight: 750; }
+    .button:hover { background: #244929; }
+    .hero-image { overflow: hidden; border-radius: 1.35rem; border: .4rem solid var(--paper); background: #b5dded; box-shadow: 0 18px 40px #34442f24; }
+    .hero-image img { width: 100%; height: auto; }
+
+    .games { padding-block: clamp(2.5rem, 6vw, 5rem); border-block: 1px solid var(--line); background: #edf2dc; }
+    .games h2 { margin-bottom: 1.5rem; }
+    .game-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.15rem; }
+    .game { overflow: hidden; min-width: 0; border-radius: 1rem; border: 1px solid #d6dfc6; background: var(--paper); }
+    .game img { width: 100%; height: auto; aspect-ratio: 2622 / 1206; background: #222; }
+    .game div { padding: .9rem 1rem 1.05rem; }
+    .game h3 { font-size: 1.45rem; }
+    .game p { margin-top: .35rem; color: var(--muted); }
+    .game:first-child { grid-column: span 2; display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; background: #f8e6b8; }
+    .game:first-child img { height: 100%; object-fit: cover; }
+    .game:first-child h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
+
+    .preview { display: grid; grid-template-columns: .65fr 1.35fr; align-items: center; gap: clamp(1rem, 5vw, 4rem); padding-block: clamp(2.5rem, 6vw, 5rem); }
+    .preview img { width: 100%; height: auto; border-radius: 1rem; }
+    .preview p { margin-top: 1rem; color: var(--muted); }
+    .parents { padding-block: clamp(2.5rem, 5vw, 4rem); background: #254528; color: #fffdf4; }
+    .parents .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 1.5rem; }
+    .parents h3 { font-size: 1.4rem; }
+    .parent-details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem; }
+    .parent-details p { margin-top: .35rem; color: #f0f3e4; }
+    .footer a { text-decoration: none; }
+
+    @media (max-width: 51rem) {
+      .hero, .preview, .parents .wrap { grid-template-columns: 1fr; }
+      .game-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 34rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .masthead .wrap { align-items: flex-start; flex-direction: column; }
+      .game-grid, .game:first-child, .parent-details { grid-template-columns: 1fr; }
+      .game:first-child { grid-column: auto; }
+      .game:first-child img { height: auto; }
+      .footer .wrap { flex-wrap: wrap; }
+    }
+
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="#top">
+        <img src="../assets/app-icon.png" alt="" width="36" height="36">
+        Toms Kleine Boederij
+      </a>
+      <nav aria-label="Hoofdnavigatie">
+        <a href="#games">Spelletjes</a>
+        <a href="#parents">Voor ouders</a>
+        <span class="language-switch" aria-label="Taal"><a href="../index.html" lang="en">English</a> <a href="index.html" lang="nl" aria-current="page">Nederlands</a> <a href="../es/index.html" lang="es">Español</a></span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="title">
+      <div>
+        <p class="platform">Voor kinderen van 3–5 jaar · iPhone en iPad</p>
+        <h1 id="title">Toms Kleine Boederij</h1>
+        <p>Vang appels, voer de dieren en ontdek elf boerderijspelletjes. Gesproken opdrachten zijn beschikbaar in het Nederlands, Engels en Spaans.</p>
+        <a class="button" href="#games">Ontdek de spelletjes</a>
+      </div>
+      <div class="hero-image">
+        <img src="../assets/01-main-farm-map-nl.jpg" alt="De boerderijkaart met stal, veld, moestuin, kippenhok en appelboom" width="1440" height="662" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="games" id="games" aria-labelledby="games-title">
+      <div class="wrap">
+        <h2 id="games-title">Elf boerderijspelletjes</h2>
+        <div class="game-grid">
+          <article class="game">
+            <img src="../assets/04-catch-apples.jpg" alt="Een mand onder een appelboom waar appels uit vallen" width="960" height="442" loading="lazy">
+            <div><h3>Appels vangen</h3><p>Schuif de mand onder de vallende appels en geef de boom water zodat er meer groeien.</p></div>
+          </article>
+          <article class="game">
+            <img src="../assets/03-drive-the-tractor.jpg" alt="Een rode tractor met een hooibaal" width="960" height="442" loading="lazy">
+            <div><h3>Met de tractor</h3><p>Pak hooibalen op en breng ze naar de schuur.</p></div>
+          </article>
+          <article class="game">
+            <img src="../assets/13-feed-the-animals.jpg" alt="Een boerderijdier dat op voer wacht" width="960" height="442" loading="lazy">
+            <div><h3>Dieren voeren</h3><p>Kies het eten dat elk dier lekker vindt.</p></div>
+          </article>
+          <article class="game">
+            <img src="../assets/14-wash-and-brush.jpg" alt="Een dier in de stal met verzorgingsspullen" width="960" height="442" loading="lazy">
+            <div><h3>Lekker schoon</h3><p>Gebruik de spons, borstel of douche om de dieren schoon te maken.</p></div>
+          </article>
+          <article class="game">
+            <img src="../assets/15-animal-sounds.jpg" alt="Boerderijdieren voor het geluidenspel" width="960" height="442" loading="lazy">
+            <div><h3>Diergeluiden</h3><p>Luister naar een echt diergeluid en tik op het juiste dier.</p></div>
+          </article>
+          <article class="game">
+            <img src="../assets/05-vegetable-garden.jpg" alt="Moestuinbakken met groenten en een gieter" width="960" height="442" loading="lazy">
+            <div><h3>De moestuin</h3><p>Plant zaadjes, geef ze water en oogst de groenten.</p></div>
+          </article>
+          <article class="game">
+            <img src="../assets/11-find-the-eggs.jpg" alt="Witte en bruine eieren in nesten naast een mand" width="960" height="442" loading="lazy">
+            <div><h3>Eieren zoeken</h3><p>Verzamel eieren op kleur en hoor ze hardop tellen.</p></div>
+          </article>
+          <article class="game">
+            <img src="../assets/06-match-baby-animals.jpg" alt="Jonge dieren en hun ouders in een weiland" width="960" height="442" loading="lazy">
+            <div><h3>Jong en oud</h3><p>Breng elk jong dier naar zijn ouder.</p></div>
+          </article>
+          <article class="game">
+            <img src="../assets/07-hide-and-seek.jpg" alt="Struiken en verstopplekken in het weiland van het konijn" width="960" height="442" loading="lazy">
+            <div><h3>Verstoppertje</h3><p>Zoek het konijntje dat zich tussen de struiken verstopt.</p></div>
+          </article>
+          <article class="game">
+            <img src="../assets/08-fix-the-fence.jpg" alt="Een houten hek waar planken ontbreken" width="960" height="442" loading="lazy">
+            <div><h3>Maak het hek</h3><p>Plaats de ontbrekende planken en sla de spijkers erin.</p></div>
+          </article>
+          <article class="game">
+            <img src="../assets/09-help-the-ducklings.jpg" alt="Eendjes bij stapstenen in het water" width="960" height="442" loading="lazy">
+            <div><h3>Help de eendjes oversteken</h3><p>Leg stapstenen neer zodat de eendjes de overkant bereiken.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="preview wrap" aria-labelledby="east-title">
+      <div>
+        <h2 id="east-title">Verder op de boerderij</h2>
+        <p>Veeg naar de oostkaart voor de jonge dieren, de verstopplekken van het konijn, het hek en de vijver.</p>
+      </div>
+      <img src="../assets/02-east-farm-map-nl.jpg" alt="De oostkaart met vier spelplekken met hangsloten" width="1440" height="662" loading="lazy">
+    </section>
+
+    <section class="parents" id="parents" aria-labelledby="parents-title">
+      <div class="wrap">
+        <h2 id="parents-title">Voor ouders</h2>
+        <div class="parent-details">
+          <div><h3>Gratis beginnen</h3><p>Download de app gratis en speel meteen Appels vangen. Eén eenmalige aankoop in de app ontgrendelt de andere tien spelletjes.</p></div>
+          <div><h3>Gesproken opdrachten</h3><p>Kies Nederlands, Engels of Spaans in het oudergedeelte. Gesproken opdrachten, muziek, spelgeluiden en diergeluiden op de achtergrond zijn apart instelbaar.</p></div>
+          <div><h3>Speel in je eigen tempo</h3><p>De spelletjes werken zonder internet en bevatten geen advertenties, accounts of abonnementen.</p></div>
+          <div><h3>Voortgang op dit apparaat</h3><p>De app bewaart voorkeuren en de voortgang van sommige spelletjes op het apparaat.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Toms Kleine Boederij</span>
+      <nav aria-label="Voetnavigatie">
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Ondersteuning</a>
+        <a href="#top">Terug naar boven</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,15 +1,14 @@
-Bedankt dat je deze testversie probeert! In Toms Kleine Boederij helpen kinderen van 3 tot 5 jaar boer Tom met elf korte spelletjes. De opdrachten worden voorgelezen in het Nederlands of Engels. Speel gerust samen met je kind en let erop welke opdrachten het zelfstandig begrijpt.
+Thank you for testing Toms Little Farm! Children aged 3 to 5 help Farmer Tom through eleven short farm games. Spoken instructions and on-screen text are available in English, Dutch and Spanish. Play together and see which tasks your child understands on their own.
 
-Waar kun je op letten?
+What to test
 
-- Boerderijkaart — Veeg in beide richtingen tussen de hoofdkaart en de oostkaart. Sluiten de beelden mooi op elkaar aan en blijft het scherm goed gevuld?
-- Appels vangen — Sleep de mand helemaal naar links, richting de gieter. Kun je daarna de mand weer pakken en met de gieter de boom water geven?
-- Moestuin — Plant een wortel. Verschijnt het konijn tijdens het groeien, wacht het op de wortel en huppelt het weg nadat het heeft gegeten?
-- De vijver — Leg de drie losse stenen zo dat de eendjes ook een schuine stap maken. Is duidelijk waar de stenen moeten liggen?
-- Taal en geluid — Wissel in het oudergedeelte tussen Nederlands en Engels. Zijn de opdrachten goed verstaanbaar en passen ze bij wat je op het scherm moet doen?
+- Farm maps — Swipe both ways between the main and east maps. Do the images line up and fill the screen?
+- Catch apples — Drag the basket all the way left towards the watering can. Can you pick up the basket again and use the watering can to water the tree?
+- Vegetable garden — Plant a carrot. Does the rabbit appear as it grows, wait for the carrot and hop away after eating it?
+- Duck pond — Place the three loose stones so the ducklings can also take a diagonal step. Is it clear where the stones should go?
+- Language and sound — Switch between English, Dutch and Spanish in the parent area. Do the on-screen instructions and recordings match the selected language and the action in each game?
+- Purchases — Check that Catch apples is free and that the other ten games open after the one-time purchase. Also test Restore Purchases in the parent area.
 
-Feedback sturen
+Sending feedback
 
-Stuur je feedback via TestFlight. Vermeld je iPhone- of iPad-model, de naam van het spel en wat je deed vlak voordat het misging. Een schermafbeelding kan helpen. We horen ook graag welke spelletjes je kind opnieuw wilde spelen en waar het hulp nodig had.
-
-Controleer of Appels vangen gratis beschikbaar is en of de overige tien spellen na de eenmalige aankoop openen. Test ook Herstel aankopen in het oudergedeelte.
+Send feedback through TestFlight. Include your iPhone or iPad model, the game you were playing and what happened just before the issue. A screenshot can help. We would also love to hear which games your child wanted to play again and where they needed help.

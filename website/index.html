@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Eleven farm games for ages 3–5 on iPhone and iPad, with spoken instructions in English, Dutch or Spanish.">
   <title>Toms Little Farm · Farm games for ages 3–5</title>
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="nl" href="nl/index.html">
+  <link rel="alternate" hreflang="es" href="es/index.html">
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <style>
     :root {
@@ -35,6 +38,8 @@
     .brand img { width: 2.25rem; height: 2.25rem; border-radius: .55rem; }
     nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-weight: 650; }
     nav a { text-decoration: none; }
+    .language-switch { display: inline-flex; flex-wrap: wrap; gap: .7rem; border-left: 1px solid var(--line); padding-left: 1rem; }
+    .language-switch [aria-current="page"] { text-decoration: underline; text-underline-offset: .22em; }
     nav a:hover, .footer a:hover { text-decoration: underline; text-underline-offset: .22em; }
 
     .hero { display: grid; grid-template-columns: .78fr 1.22fr; align-items: center; gap: clamp(1.5rem, 4vw, 4rem); padding-block: clamp(2rem, 6vw, 5.5rem); }
@@ -94,8 +99,8 @@
       </a>
       <nav aria-label="Main navigation">
         <a href="#games">Games</a>
-        <a href="es/index.html" lang="es">Español</a>
         <a href="#parents">For parents</a>
+        <span class="language-switch" aria-label="Language"><a href="index.html" lang="en" aria-current="page">English</a> <a href="nl/index.html" lang="nl">Nederlands</a> <a href="es/index.html" lang="es">Español</a></span>
       </nav>
     </div>
   </header>

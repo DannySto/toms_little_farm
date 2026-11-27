@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Once juegos de granja para niños de 3 a 5 años en iPhone y iPad, con instrucciones habladas en español, neerlandés e inglés.">
   <title>La pequeña granja de Tom · Juegos para niños de 3 a 5 años</title>
+  <link rel="alternate" hreflang="en" href="../index.html">
+  <link rel="alternate" hreflang="nl" href="../nl/index.html">
+  <link rel="alternate" hreflang="es" href="index.html">
   <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
   <style>
     :root {
@@ -35,6 +38,8 @@
     .brand img { width: 2.25rem; height: 2.25rem; border-radius: .55rem; }
     nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-weight: 650; }
     nav a { text-decoration: none; }
+    .language-switch { display: inline-flex; flex-wrap: wrap; gap: .7rem; border-left: 1px solid var(--line); padding-left: 1rem; }
+    .language-switch [aria-current="page"] { text-decoration: underline; text-underline-offset: .22em; }
     nav a:hover, .footer a:hover { text-decoration: underline; text-underline-offset: .22em; }
 
     .hero { display: grid; grid-template-columns: .78fr 1.22fr; align-items: center; gap: clamp(1.5rem, 4vw, 4rem); padding-block: clamp(2rem, 6vw, 5.5rem); }
@@ -94,8 +99,8 @@
       </a>
       <nav aria-label="Navegación principal">
         <a href="#games">Juegos</a>
-        <a href="../index.html" lang="en">English</a>
         <a href="#parents">Para padres</a>
+        <span class="language-switch" aria-label="Idioma"><a href="../index.html" lang="en">English</a> <a href="../nl/index.html" lang="nl">Nederlands</a> <a href="index.html" lang="es" aria-current="page">Español</a></span>
       </nav>
     </div>
   </header>
@@ -109,7 +114,7 @@
         <a class="button" href="#games">Descubre los juegos</a>
       </div>
       <div class="hero-image">
-        <img src="../assets/01-main-farm-map.jpg" alt="El mapa de la granja con el granero, el campo, el huerto, el gallinero y el manzano" width="1440" height="662" fetchpriority="high">
+        <img src="../assets/01-main-farm-map-es.svg" alt="El mapa de la granja con el granero, el campo, el huerto, el gallinero y el manzano" width="1440" height="662" fetchpriority="high">
       </div>
     </section>
 
@@ -170,7 +175,7 @@
         <h2 id="east-title">Al otro lado de la granja</h2>
         <p>Desliza hasta el mapa del este para encontrar las crías, los escondites del conejo, la valla y el estanque.</p>
       </div>
-      <img src="../assets/02-east-farm-map.jpg" alt="El mapa del este con cuatro lugares de juego señalados con candados" width="1440" height="662" loading="lazy">
+      <img src="../assets/02-east-farm-map-es.svg" alt="El mapa del este con cuatro lugares de juego señalados con candados" width="1440" height="662" loading="lazy">
     </section>
 
     <section class="parents" id="parents" aria-labelledby="parents-title">

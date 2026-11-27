@@ -1075,17 +1075,17 @@ struct EastGameView: View {
 
     private func parentName(_ id: Int) -> String {
         if language == .spanish { return ["Gallina", "Vaca", "Oveja", "Cerdo", "Cabra", "Perro", "Gato", "Caballo", "Burro", "Ganso", "Pájaro"][id] }
-        (english ? ["Hen", "Cow", "Sheep", "Pig", "Goat", "Dog", "Cat", "Horse", "Donkey", "Goose", "Bird"] : ["Kip", "Koe", "Schaap", "Varken", "Geit", "Hond", "Kat", "Paard", "Ezel", "Gans", "Vogel"])[id]
+        return (english ? ["Hen", "Cow", "Sheep", "Pig", "Goat", "Dog", "Cat", "Horse", "Donkey", "Goose", "Bird"] : ["Kip", "Koe", "Schaap", "Varken", "Geit", "Hond", "Kat", "Paard", "Ezel", "Gans", "Vogel"])[id]
     }
 
     private func babyName(_ id: Int) -> String {
         if language == .spanish { return ["Pollito", "Ternero", "Cordero", "Lechón", "Cabrito", "Cachorro", "Gatito", "Potro", "Burrito", "Ansarino", "Pajarito"][id] }
-        (english ? ["Chick", "Calf", "Lamb", "Piglet", "Kid", "Puppy", "Kitten", "Foal", "Donkey foal", "Gosling", "Nestling"] : ["Kuiken", "Kalf", "Lam", "Biggetje", "Geitje", "Puppy", "Kitten", "Veulen", "Ezelveulen", "Ganzenkuiken", "Jong vogeltje"])[id]
+        return (english ? ["Chick", "Calf", "Lamb", "Piglet", "Kid", "Puppy", "Kitten", "Foal", "Donkey foal", "Gosling", "Nestling"] : ["Kuiken", "Kalf", "Lam", "Biggetje", "Geitje", "Puppy", "Kitten", "Veulen", "Ezelveulen", "Ganzenkuiken", "Jong vogeltje"])[id]
     }
 
     private func hidingName(_ id: Int) -> String {
         if language == .spanish { return ["Arbusto", "Bala de heno", "Cubo boca abajo", "Barril", "Roca"][id] }
-        (english ? ["Bush", "Hay bale", "Upside-down bucket", "Barrel", "Rock"] : ["Struik", "Hooibaal", "Omgekeerde emmer", "Ton", "Rots"])[id]
+        return (english ? ["Bush", "Hay bale", "Upside-down bucket", "Barrel", "Rock"] : ["Struik", "Hooibaal", "Omgekeerde emmer", "Ton", "Rots"])[id]
     }
 
     private func numbered(_ name: String, _ index: Int) -> String { "\(name) \(index + 1)" }
