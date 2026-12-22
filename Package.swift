@@ -16,7 +16,10 @@ let package = Package(
         .testTarget(
             name: "FarmLogicTests",
             dependencies: ["FarmLogic"],
-            path: "Tests"
+            path: "Tests",
+            resources: ["Garden", "FarmMap", "Field", "Orchard"].map { name in
+                .copy("../Assets.xcassets/\(name)Background.imageset/\(name)Background.png")
+            }
         )
     ]
 )

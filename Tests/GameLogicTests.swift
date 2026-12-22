@@ -90,7 +90,7 @@ struct GameLogicTests {
 
     @Test func eggSessionStopsAtFiftyEvenAcrossRounds() {
         var basket = EggBasket(targetColor: .white, colors: [.white, .white])
-        for _ in 0..<18 {
+        for _ in 0..<25 {
             basket.reset(targetColor: .white, colors: [.white, .white])
             _ = basket.collect(0)
             _ = basket.collect(1)
@@ -188,13 +188,19 @@ struct GameLogicTests {
 
         let caughtApple = apples.catchAtRim(from: 145, to: 144, horizontalDistance: 0)
         #expect(caughtApple)
-        let target = try #require(eggs.colors.firstIndex(of: eggs.targetColor))
-        let collectedEgg = eggs.collect(target)
-        #expect(collectedEgg == .collected(1))
+        eggs.reset(targetColor: .white, colors: [.white, .brown, .white])
+        let firstEgg = eggs.collect(0)
+        #expect(firstEgg == .collected(1))
+        #expect(eggs.totalCollected == 50)
+        #expect(!eggs.isSessionComplete)
+        #expect(eggs.savedTotal == 49)
+        let lastEgg = eggs.collect(2)
+        #expect(lastEgg == .collected(2))
         #expect(apples.isComplete)
         #expect(eggs.isSessionComplete)
         reopened.appleTotal = apples.caught
-        reopened.eggTotal = eggs.totalCollected
+        #expect(eggs.savedTotal == 0)
+        reopened.eggTotal = eggs.savedTotal
         #expect(AppleCatchScore(resumingTotal: preferences.appleTotal).caught == 0)
         #expect(EggBasket(resumingTotal: preferences.eggTotal).totalCollected == 0)
     }
@@ -232,7 +238,12 @@ struct GameLogicTests {
 
     @Test func outdoorSkyColorsMatchTheGardenReference() throws {
         func skyColor(in backdrop: Backdrop) throws -> [Int] {
+            #if SWIFT_PACKAGE
+            let url = try #require(Bundle.module.url(forResource: backdrop.rawValue, withExtension: "png"))
+            let image = try #require(UIImage(contentsOfFile: url.path)?.cgImage)
+            #else
             let image = try #require(UIImage(named: backdrop.rawValue)?.cgImage)
+            #endif
             // This location is open sky in every outdoor illustration.
             let point = CGRect(x: Int(Double(image.width) * 0.55),
                                y: Int(Double(image.height) * 0.07), width: 1, height: 1)
